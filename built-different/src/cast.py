@@ -239,3 +239,24 @@ def football(parent=None):
 
 DREAM_FN = dict(rocket=rocket, guitar=guitar, kite=kite, bat=bat, brush=brush, flute=flute, drum=drum, ball=football)
 DREAMS = list(DREAM_FN)
+
+def toyrocket(parent=None):
+    """lacquered toy rocket (the girl's in S05/S14), bigger than the hero's paper one"""
+    g = _grp('toyrocket', parent)
+    banded([(.05, -.16), (.075, -.12), (.08, .05), (.072, .16), (.05, .24), (.022, .30), (0, .32)], [-.08, .12, .2],
+           [lacquer('ivory'), lacquer('vermilion'), lacquer('ivory'), lacquer('vermilion')], 40, parent=g, name='tr_body')
+    for i in range(4):
+        a = i * 90
+        f = plate([(0, 0), (.09, -.08), (.085, .02), (0, .1)], lacquer('peacock'), .012, .003, 1, parent=g, name='tr_fin')
+        f.location = (math.cos(rad(a)) * .07, math.sin(rad(a)) * .07, -.12); f.rotation_euler = (0, 0, rad(a))
+    cyl(.028, .012, lacquer('lemon', grain=0), .002, 24, parent=g, loc=(0, -.074, .07), rot=(90, 0, 0), name='tr_window')
+    lathe([(.045, 0), (.03, -.05), (0, -.06)], metal('brass', .3), 24, parent=g, loc=(0, 0, -.16), name='tr_nozzle')
+    return g
+
+def rollingpin(parent=None):
+    g = _grp('rollingpin', parent)
+    lathe([(0, -.32), (.018, -.32), (.022, -.2), (.045, -.18), (.05, 0), (.045, .18), (.022, .2), (.018, .32), (0, .32)],
+          wood('#C9A46A', '#9A7444', 2.5, .5, .2), 32, parent=g, name='rp')
+    return g
+
+DREAM_FN.update(toyrocket=toyrocket, rollingpin=rollingpin)

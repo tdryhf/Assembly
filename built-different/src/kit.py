@@ -1139,6 +1139,7 @@ def world(top='#1d2422', horizon='#39443f', bottom='#0c0e0d', strength=1.0, shar
 
 # ------------------------------------------------------------------ render
 QUALITY = {
+    'anim':    dict(pct=25, spp=14, noise=.12),     # whole-film animatic on CPU
     'draft':   dict(pct=34, spp=20, noise=.12),
     'preview': dict(pct=50, spp=64, noise=.05),
     'still':   dict(pct=100, spp=192, noise=.015),
