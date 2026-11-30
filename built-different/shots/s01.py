@@ -167,16 +167,21 @@ def build():
                     a = (f - born) / FPS
                     return (.9 + 1.1 * a) * (1.6 if far else 1.0)
                 bake(ob, F0, F1, loc=L, scale=Sc, rot=lambda f, j=j: (j * 33 + f * .8, j * 17, j * 51 + f * .5), step=2)
-        # dust shaken off the lintel by the thud
-        dust = cotton('#5E5C53', '#33322d', .2)
-        for k in range(16):
-            x = -2.3 + k * .3 + rng.uniform(-.1, .1)
-            p0 = Vector((x, FY - .5, GATE_H + .5)); vel = Vector((rng.uniform(-.3, .3), -rng.uniform(.4, 1.0), rng.uniform(-.2, .3)))
-            ob = obj(P[k % len(P)], 'dust', dust, None, tuple(p0), (k * 40, k * 20, 0), .01)
+        # the thud blows a puff of soot out of the shutter slot: bursts outwards, rolls, thins away
+        dust = cotton('#4f4d46', '#2c2b27', .25)
+        for k in range(6):
+            a = (k / 5 - .5) * 2.6
+            p0 = Vector((math.sin(a) * 1.2, FY - .45, GATE_H - .1 + rng.uniform(-.2, .3)))
+            vel = Vector((math.sin(a) * rng.uniform(3.5, 5.0), -rng.uniform(3.0, 5.0), rng.uniform(-1.2, 1.6)))
+            ob = obj(P[k % len(P)], 'soot', dust, None, tuple(p0), (k * 40, k * 20, k * 7), .01)
             def L(f, p0=p0, vel=vel):
                 t = max(0, f - THUD) / FPS
-                return tuple(p0 + vel * t * 1.6 + Vector((0, 0, -4.5 * t * t)))
-            bake(ob, F0, F1, loc=L, scale=lambda f, k=k: .01 if f < THUD else (.05 + .13 * (1 - math.exp(-(f - THUD) / 5))) * (1 + .03 * (k % 5)) * (1 - .9 * seg(f, THUD + 10, THUD + 30)))
+                return tuple(p0 + vel * (1 - math.exp(-4.5 * t)) / 4.5 + Vector((0, 0, -.25 * t)))
+            def Sc(f, k=k):
+                if f < THUD: return .01
+                g = (f - THUD)
+                return (.2 + 1.0 * (1 - math.exp(-g / 3.0))) * (1 + .12 * (k % 3)) * (1 - .97 * smoothstep(seg(f, THUD + 5, THUD + 18)))
+            bake(ob, F0, F1, loc=L, scale=Sc, rot=lambda f, k=k: (k * 40 + 6 * f, k * 20 + 4 * f, k * 7))
 
     # ---- camera: low behind the children, push in, tilt up the colossus, rack to the hero
     cam = camera((0, CAM_Y0, 1.2), (0, 4, 2.0), 16, 8)
