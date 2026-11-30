@@ -27,6 +27,14 @@ def grimy_glass(glow='#C9C27A', strength=.6, dark=.5, rough=.18):
     return nt.done(nt.bsdf(base=c, rough=nt.smooth(grime, 0, 1, rough, .7), spec=.6, emit=ec, emit_s=e,
                            normal=nt.bump(nt.noise(p, 30, 3), .05, .003)))
 
+@cached
+def mural(palette=('peacock', 'marigold', 'rani', 'parrot', 'sky', 'vermilion', 'lemon', 'indigo', 'coral')):
+    """pressed-tin panels each painted its own bright colour (reads the per-panel `rnd`)"""
+    nt = NT('mural'); r = nt.attr('rnd'); p = nt.coord('Object')
+    c = nt.ramp(r, [(i / len(palette), col) for i, col in enumerate(palette)], 'CONSTANT')
+    c = nt.mix(nt.smooth(nt.noise(p, 3, 3), .4, .8, 0, .15), c, '#ffffff')
+    return nt.done(nt.bsdf(base=c, rough=.3, coat=.8, coat_r=.06, normal=nt.bump(nt.noise(p, 40, 3), .05, .004)))
+
 def puffs(n=6, seed=0):
     return [puff_me(seed + i, 12 + i % 4, .55, (.25, .55), 1.0, .07, .10) for i in range(n)]
 
@@ -37,7 +45,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
     then = era == 'then'
     iron = enamel('#2E302C', .45, chips=.3, rust=.55, grime=.6, coat=.15) if then else enamel('ivory', .3, 0, 0, 0)
     steel = metal('iron', tarnish=.55) if then else metal('brass', tarnish=0)
-    panel = enamel('bottle', .42, chips=.28, rust=.40, grime=.7, coat=.3, streaks=.9, var=.06)
+    panel = enamel('bottle', .42, chips=.28, rust=.40, grime=.7, coat=.3, streaks=.9, var=.06) if then else mural()
     root = empty('factory')
 
     # ---- yard
@@ -64,7 +72,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
         if bricks:
             for s in (-1, 1):
                 w = 12 - gx
-                brick_wall(w, 4.6, brickmat('#5c3b2e', '#2a1c16', .6), .21, .078, .1, .011, seed=seed + s, loc=(s * (gx + w / 2), FY, 0))
+                brick_wall(w, 4.6, brickmat('#5c3b2e', '#2a1c16', .6) if then else brickmat('#C8664A', '#8C3F2C', .05), .21, .078, .1, .011, seed=seed + s, loc=(s * (gx + w / 2), FY, 0))
         else:
             for s in (-1, 1):
                 box((12 - gx, .1, 4.6), concrete('#4a352c'), 0, loc=(s * (gx + (12 - gx) / 2), FY, 2.3))
@@ -84,7 +92,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
         for s in (-1, 1):
             box((.5, .5, 12.3), iron, .04, loc=(s * 12.1, FY - .12, 6.15), name='pier')
         # factory windows
-        gl = grimy_glass('#B9B27A', .16, .48)
+        gl = grimy_glass('#B9B27A', .16, .48) if then else grimy_glass('#FFE3A0', .45, .2, .08)
         for x in (-8.6, -5.2, 5.2, 8.6):
             box((2.5, .16, 3.8), iron, .03, loc=(x, FY - .08, 8.0), name='winframe')
             box((2.2, .05, 3.5), gl, 0, loc=(x, FY - .17, 8.0), name='winglass')
@@ -93,7 +101,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
             tile(box_me((2.2, .05, .04), .008, 1), [TRS((x, FY - .2, 6.25 + i * 3.5 / 8)) for i in range(1, 8)], 'mullion_h', None, iron)
             box((2.7, .5, .14), iron, .02, loc=(x, FY - .3, 5.95), name='sill')
         # the two round 'eyes' above the gate, with frowning iron brows
-        H['eye_glass'] = grimy_glass('#C9B862', 1.0, .30, .12)
+        H['eye_glass'] = grimy_glass('#C9B862', 1.0, .30, .12) if then else grimy_glass('#FFE9B0', .8, .1, .05)
         for s in (-1, 1):
             x = s * 2.35
             cyl(1.02, .1, H['eye_glass'], 0, 64, loc=(x, FY - .12, 8.0), rot=(90, 0, 0), name='eye_glass')
@@ -101,10 +109,11 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
             for a in (0, 90):
                 box((2.05, .07, .07), iron, .01, loc=(x, FY - .22, 8.0), rot=(0, a, 0), name='eye_bar')
             rivets([(x + 1.06 * math.cos(t), FY - .33, 8.0 + 1.06 * math.sin(t)) for t in np.linspace(0, TAU, 16, endpoint=False)], .03, steel, name='eye_rivets')
-            b = box((2.6, .7, .16), iron, .03, loc=(x + s * .15, FY - .45, 9.45), rot=(-8, -s * 14, 0), name='brow')
+            b = box((2.6, .7, .16), iron, .03, loc=(x + s * .15, FY - .45, 9.45 + (0 if then else .25)), rot=(-8, (-s * 14) if then else (s * 12), 0), name='brow')
         # BUILT TO ORDER plate over the gate
-        sign_plate = enamel('#BDB39A', .45, chips=.45, rust=.5, grime=.55, coat=.3, streaks=.8)
-        red = enamel('stampred', .35, chips=.25, rust=.3, grime=.35, coat=.6, streaks=.4)
+        sign_plate = enamel('#BDB39A', .45, chips=.45, rust=.5, grime=.55, coat=.3, streaks=.8) if then else enamel('ivory', .3, 0, 0, 0, coat=.9)
+        red = enamel('stampred', .35, chips=.25, rust=.3, grime=.35, coat=.6, streaks=.4) if then else lacquer('vermilion')
+        H['bto_plate_mat'], H['bto_ink'] = sign_plate, red
         box((6.9, .14, 1.25), sign_plate, .04, loc=(0, FY - .3, 5.55), name='bto_plate')
         box((7.1, .1, 1.45), iron, .03, loc=(0, FY - .24, 5.55), name='bto_frame')
         rivets([(x, FY - .38, z) for x in (-3.3, 3.3) for z in (5.05, 6.05)], .05, steel, name='bto_bolts')
@@ -162,7 +171,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
         for i, x in enumerate(np.arange(-10.5, 10.4, 1.5)):
             a, b = ((x, gy + .05, 12.5), (x + 1.5, gy + .05, 15.9)) if i % 2 else ((x, gy + .05, 15.9), (x + 1.5, gy + .05, 12.5))
             tube([a, b], steel, .045, 8, name='gantry_d')
-        red = enamel('stampred', .33, chips=.3, rust=.45, grime=.45, coat=.7, streaks=.6)
+        red = enamel('stampred', .33, chips=.3, rust=.45, grime=.45, coat=.7, streaks=.6) if then else lacquer('marigold', rough=.25)
         grp, obs = letters('ASSEMBLY LINE', red, 'impact.ttf', 1, .38, .035, 3, 1.04, 8, loc=(0, FY + .2, 14.2), width=20.0)
         H['sign'], H['sign_letters'] = grp, obs
         H['line_letters'] = obs[-4:]
@@ -181,7 +190,7 @@ def factory_ext(era='then', seed=3, bricks=True, background=True):
         tile(tooth, [TRS((0, FY + 1.2 + i * 3.0, 12.3), (0, 0, 90)) for i in range(5)], 'sawtooth', None, panel)
         tile(box_me((23.6, .06, 1.4), 0, 1), [TRS((0, FY + 1.17 + i * 3.0, 13.05)) for i in range(5)], 'sawglass', None, grimy_glass('#B8B070', .3, .5))
         H['chimney_tops'] = []
-        brick = concrete('#4b3830', .8, .9, 0, '#231915')
+        brick = concrete('#4b3830', .8, .9, 0, '#231915') if then else lacquer('vermilion', rough=.4)
         for x, y, h in ((-9.6, FY + 6.5, 17.0), (9.6, FY + 6.5, 18.5)):
             prof = [(1.25, 0), (1.15, h * .5), (.92, h - 1.4), (1.1, h - 1.1), (1.1, h - .7), (.95, h - .6), (.95, h)]
             lathe(prof, brick, 48, loc=(x, y, 12.3), name='chimney', cap=False)
