@@ -1,6 +1,6 @@
 # BUILT DIFFERENT
 
-The Class 81 morning-assembly walk-in film: a 58-second seamless loop, 1,392 frames at 24 fps, 120 BPM.
+The Class 8-I morning-assembly walk-in film: a 58-second seamless loop, 1,392 frames at 24 fps, 120 BPM.
 A morning ASSEMBLY against an ASSEMBLY LINE. In 1986 a toy factory of expectations stamps every child into DOCTOR or
 ENGINEER, until a mother pulls STOP. In 2026 the same machine is the children's carnival. Story and look: `TREATMENT.md`.
 Exact frames: `timeline.json`. Sound: `audio/BRIEF.md`.
@@ -46,7 +46,7 @@ Exact frames: `timeline.json`. Sound: `audio/BRIEF.md`.
 | | S15 BOYS CRY TOO | The mask falls off, DON'T falls off the sign, TOO pops up; his dad hugs him. |
 | | S16 WAAH! | Same hall, in colour: the heads snap round… and everyone leaps up cheering. Confetti. |
 | | S17 The stage | The press is a stage: a new career pops up on every beat, a DOCTOR by choice among them; then ANYTHING! |
-| | S18 The carnival | The painted factory. LINE falls off, CLASS 81 lights up, BUILT DIFFERENT flips over; holi powder fills the lens and drains to grey: the loop. |
+| | S18 The carnival | The painted factory. LINE falls off, CLASS 8-I lights up, BUILT DIFFERENT flips over; holi powder fills the lens and drains to grey: the loop. |
 
 Matched pairs share their set and camera: S01/S18, S05/S14, S06/S15, S07/S16, S04/S17.
 

@@ -25,6 +25,6 @@
     {"id":"s15","act":"NOW","start":960,"len":72,"name":"BOYS CRY TOO","events":{"mask_hits_floor":6,"dont_falls":12,"too_pops":24,"hug":36}},
     {"id":"s16","act":"NOW","start":1032,"len":72,"name":"WAAH!","events":{"heads_snap":24,"waah_jump":36,"confetti":36}},
     {"id":"s17","act":"NOW","start":1104,"len":96,"name":"Press is a stage: pop, pop, pop","events":{"pop_1":0,"pop_2":12,"pop_3":24,"pop_4":36,"pop_5":48,"pop_6":60,"pop_7":72,"pop_8":84}},
-    {"id":"s18","act":"NOW","start":1200,"len":192,"name":"Carnival exterior: CLASS 81 ASSEMBLY / BUILT DIFFERENT","events":{"fanfare":0,"line_falls":48,"class81_on":60,"built_different_flips":96,"powder_burst":156,"frame_filled":184}}
+    {"id":"s18","act":"NOW","start":1200,"len":192,"name":"Carnival exterior: CLASS 8-I ASSEMBLY / BUILT DIFFERENT","events":{"fanfare":0,"line_falls":48,"class81_on":60,"built_different_flips":96,"powder_burst":156,"frame_filled":184}}
   ]
 }

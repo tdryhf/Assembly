@@ -1,4 +1,4 @@
-# BUILT DIFFERENT — Class 81 walk-in film (slide 1)
+# BUILT DIFFERENT — Class 8-I walk-in film (slide 1)
 
 Brand-new 3D animated film. Nothing is reused from the old split-screen video.
 Made in Blender 5.2 / Cycles (path traced), every model, texture, sound and note of music is original.
@@ -13,7 +13,7 @@ Each old stereotype is a physical sign, and each one is physically broken into s
 
 | THEN (1986) | what it does to the kids | NOW (2026) |
 |---|---|---|
-| **ASSEMBLY LINE** | all kids go in, one product comes out | the word LINE falls off: **CLASS 81 ASSEMBLY** |
+| **ASSEMBLY LINE** | all kids go in, one product comes out | the word LINE falls off: **CLASS 8-I ASSEMBLY** |
 | **BUILT TO ORDER** | parents place the order | **BUILT DIFFERENT** |
 | **TIMEPASS** (bin for art, music, sport) | claws take their dreams away | TIME falls off, ION swings in: **PASSION** |
 | **DOCTOR / ENGINEER** (2-option press) | colour crushed out, identical grey dolls | **OUT OF ORDER**: the press is a stage, a new career pops up on every beat (a doctor too, by choice) |
@@ -49,7 +49,7 @@ Each old stereotype is a physical sign, and each one is physically broken into s
 | S15 | 60 | 2.5 | BOYS CRY TOO: hug |
 | S16 | 60 | 2.5 | WAAH! |
 | S17 | 90 | 3.75 | Press-as-stage: a new career every beat |
-| S18 | 168 | 7.0 | EXT 2026. Factory is a carnival. LINE falls off → CLASS 81 ASSEMBLY, BUILT DIFFERENT. Powder cloud → grey smoke → loops to S01 |
+| S18 | 168 | 7.0 | EXT 2026. Factory is a carnival. LINE falls off → CLASS 8-I ASSEMBLY, BUILT DIFFERENT. Powder cloud → grey smoke → loops to S01 |
 
 Total ≈ 1320 frames ≈ 55 s, seamless loop (picture and sound). Also cut a short ~20 s loop from the same renders.
 

@@ -32,12 +32,12 @@ for k,t in CAREER.items():
 # --- finale -----------------------------------------------------------------------------------
 for v in V:
     for i,(rt,pt) in enumerate(((1.0,1.0),(1.0,1.25),(0.85,1.2),(1.2,1.35),(1.0,1.45))):
-        add(f'class81_{v}_{i}',v,'Class eighty-one!',rt,pt)
+        add(f'class8i_{v}_{i}',v,'Class eight I!',rt,pt)
         add(f'builtdiff_{v}_{i}',v,'Built different!',rt,pt)
         add(f'built_{v}_{i}',v,'Built!',rt,pt)
         add(f'different_{v}_{i}',v,'Different!',rt,pt)
-    for i,w in enumerate(('Class!','Eighty!','One!','Eighty one!')):
-        add(f'c81w{i}_{v}',v,w,1.0,1.25)
+    for i,w in enumerate(('Class!','Eight!','I!','Eight I!')):
+        add(f'c8iw{i}_{v}',v,w,1.0,1.25)
 # --- WAAH and crowd vocabulary ----------------------------------------------------------------
 for v in V:
     waah={'a':ph('wɑː','waah')+'!','b':'Wah!','c':'Waah!','d':'Wow!','e':ph('wɑː','wah')+' '+ph('wɑː','wah')+'!'}

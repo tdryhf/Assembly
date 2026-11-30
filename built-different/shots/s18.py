@@ -3,7 +3,7 @@ S18 . EXT 2026 . The carnival.  192 frames, NOW -> (loop) THEN.
 Events: fanfare 0, line_falls 48, class81_on 60, built_different_flips 96, powder_burst 156, frame_filled 184.
 The S01 yard from the same lens, now a carnival: the factory painted, bunting, garlands, balloons, children dancing, coloured
 smoke from the chimneys. The hero looks back over her shoulder and this time she grins. LINE topples off the sign (48);
-ASSEMBLY slides over and CLASS 81 pops on in bulbs beside it (60). BUILT TO ORDER flips to BUILT DIFFERENT (96).
+ASSEMBLY slides over and CLASS 8-I pops on in bulbs beside it (60). BUILT TO ORDER flips to BUILT DIFFERENT (96).
 Holi powder cannons fire (156), the cloud rolls over the lens (184), and its colour drains to the grey smoke of S01 frame 0:
 the loop joins.
 """
@@ -39,7 +39,7 @@ def build():
     area((0, -16, 6), (0, 4, 2), 10, 700, 6000, name='fill')
     bake(F['shutter'], F0, F1, loc=lambda f: (0, F['shutter'].location.y, 2.93))
     glow_anim(F['eye_glass'], F0 - 1, F1 + 1, lambda f: .8 + .2 * math.sin(f / 4))
-    # --- LINE topples off; ASSEMBLY slides over; CLASS 81 pops on in bulbs
+    # --- LINE topples off; ASSEMBLY slides over; CLASS 8-I pops on in bulbs
     for i, o in enumerate(F['line_letters']):
         p0 = o.location.copy(); t0 = LF - 6 + i * 2.5
         wz = rng.uniform(-60, 60)
@@ -55,7 +55,7 @@ def build():
         bake(o, F0, F1, loc=lambda f, p0=p0: (p0.x + shift * back_out(seg(f, LF + 4, LF + 12), 1.2), p0.y, p0.z))
     cl = empty('class81', None, (-6.4, FY + .05, 14.2))
     box((6.6, .2, 2.6), lacquer('indigo', rough=.3), .06, parent=cl, loc=(0, .1, 0), name='c81board')
-    g81, L81 = letters('CLASS 81', lacquer('ivory', rough=.25), 'impact.ttf', 1, .25, .03, 3, 1.05, 8, parent=cl, loc=(0, -.12, 0), width=5.7)
+    g81, L81 = letters('CLASS 8-I', lacquer('ivory', rough=.25), 'impact.ttf', 1, .25, .03, 3, 1.05, 8, parent=cl, loc=(-.32, -.12, 0), width=5.1)
     groups = [glow('#ffe08a', 0.0, 'c81bulb%d' % k) for k in range(8)]
     pts = [(x, -.05, z) for x in np.arange(-3.1, 3.11, .31) for z in (-1.15, 1.15)] + [(x, -.05, z) for x in (-3.2, 3.2) for z in np.arange(-.9, .95, .31)]
     pts.sort(key=lambda p: (p[0], p[2]))

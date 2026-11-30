@@ -681,7 +681,7 @@ def build_sfx():
     for k in range(8):
         hit('sfx', 'machines', tick(R('relay', k), 1500, .04), c81 + fr(k * 1.2), -10, -.6 + .15 * k)
     place('sfx', 'glass', (bell('D6', 1.4) + bell('F#6', 1.4) + bell('A6', 1.4)) / 3, c81 + fr(10), -8, 0, {'plate': -8})
-    say('Class eighty-one!', c81 + fr(12), db=-1, chain='happy', voice='en-us+m3', speed=140, pitch=50, sends={'stage': -8})
+    say('Class eight I!', c81 + fr(12), db=-1, chain='happy', voice='en-us+m3', speed=140, pitch=50, sends={'stage': -8})
     bd = g('s18', 'built_different_flips')
     k = 0; at = bd - fr(10)
     while at < bd:
