@@ -1,0 +1,30 @@
+{
+  "title": "BUILT DIFFERENT",
+  "fps": 24,
+  "bpm": 120,
+  "frames_per_beat": 12,
+  "frames_per_bar": 48,
+  "total_frames": 1392,
+  "total_seconds": 58.0,
+  "note": "All event frames are LOCAL to the shot (frame 0 = first frame of shot). Global frame = shot.start + local. Every cut is on a beat.",
+  "shots": [
+    {"id":"s01","act":"THEN","start":0,"len":96,"name":"Factory exterior 1986","events":{"horn":6,"smoke_clears":22,"gate_thud":48}},
+    {"id":"s02","act":"THEN","start":96,"len":96,"name":"Claws snatch the dreams","events":{"claw_1":36,"claw_2":48,"claw_3":60,"claw_4":72,"hero_hides_rocket":84}},
+    {"id":"s03","act":"THEN","start":192,"len":48,"name":"TIMEPASS bin","events":{"tumble_start":0,"lid_slam":36}},
+    {"id":"s04","act":"THEN","start":240,"len":96,"name":"Press: DOCTOR / ENGINEER","events":{"slam_doctor_1":12,"slam_engineer_1":36,"slam_doctor_2":60,"slam_engineer_2":84}},
+    {"id":"s05","act":"THEN","start":336,"len":48,"name":"GIRLS -> KITCHEN","events":{"snatch":12,"rolling_pin":24,"shutter_slam":36}},
+    {"id":"s06","act":"THEN","start":384,"len":48,"name":"BOYS DON'T CRY","events":{"tear_falls":8,"tear_shatters":18,"mask_clamp":24,"bolt_1":30,"bolt_2":36}},
+    {"id":"s07","act":"THEN","start":432,"len":72,"name":"LOG KYA KAHENGE?","events":{"sign_flicker_on":4,"heads_snap":24,"glasses_flash":30,"spotlight_shrinks":48}},
+    {"id":"s08","act":"THEN","start":504,"len":72,"name":"Thousands of identical dolls","events":{"lamps_1":12,"lamps_2":24,"lamps_3":36,"lamps_4":48,"lamps_5":60}},
+    {"id":"s09","act":"BREAK","start":576,"len":72,"name":"Hero girl under the press","events":{"press_starts":0,"eyes_shut":30,"lifts_rocket":48}},
+    {"id":"s10","act":"BREAK","start":648,"len":48,"name":"Mother pulls STOP","events":{"grabs_lever":12,"lever_slams":24,"sparks":24}},
+    {"id":"s11","act":"BREAK","start":696,"len":72,"name":"Stamp halts, cracks, shatters","events":{"brake_screech":0,"halt":8,"silence_from":12,"crack_1":24,"crack_2":33,"crack_3":40,"shatter":48}},
+    {"id":"s12","act":"BREAK","start":768,"len":96,"name":"Colour wave, walls fall","events":{"drop":0,"wall_1_falls":36,"wall_2_falls":48,"sun_full":60}},
+    {"id":"s13","act":"NOW","start":864,"len":24,"name":"Split-flap 1986 -> 2026","events":{"flaps_start":0,"flaps_land":18}},
+    {"id":"s14","act":"NOW","start":888,"len":72,"name":"GIRLS -> ANYWHERE","events":{"sign_change":12,"ignition":24,"liftoff":36,"dosa_flip":48}},
+    {"id":"s15","act":"NOW","start":960,"len":72,"name":"BOYS CRY TOO","events":{"mask_hits_floor":6,"dont_falls":12,"too_pops":24,"hug":36}},
+    {"id":"s16","act":"NOW","start":1032,"len":72,"name":"WAAH!","events":{"heads_snap":24,"waah_jump":36,"confetti":36}},
+    {"id":"s17","act":"NOW","start":1104,"len":96,"name":"Press is a stage: pop, pop, pop","events":{"pop_1":0,"pop_2":12,"pop_3":24,"pop_4":36,"pop_5":48,"pop_6":60,"pop_7":72,"pop_8":84}},
+    {"id":"s18","act":"NOW","start":1200,"len":192,"name":"Carnival exterior: CLASS 81 ASSEMBLY / BUILT DIFFERENT","events":{"fanfare":0,"line_falls":48,"class81_on":60,"built_different_flips":96,"powder_burst":156,"frame_filled":184}}
+  ]
+}

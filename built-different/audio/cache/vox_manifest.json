@@ -1,0 +1,4608 @@
+[
+{
+"id": "doctor_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "doctor_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "doctor_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "doctor_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "doctor_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "doctor_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "doctor_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctor_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "doctor_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Doctor!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "doctor_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "doctor_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "doctor_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "doctor_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "doctor_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "doctor_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "doctor_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctor_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "doctor_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Doctor!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "engineer_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "engineer_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "engineer_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "engineer_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "engineer_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "engineer_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "engineer_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "engineer_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Engineer.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "engineer_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Engineer!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "engineer_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "engineer_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "engineer_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "engineer_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "engineer_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "engineer_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "engineer_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "engineer_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Engineer.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "engineer_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Engineer!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "girls_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "girls_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "girls_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "girls_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "girls_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "girls_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "girls_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "girls_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "girls_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Girls!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "girls_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "girls_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "girls_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "girls_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "girls_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "girls_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "girls_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "girls_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "girls_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Girls!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "kitchen_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "kitchen_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "kitchen_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "kitchen_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "kitchen_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "kitchen_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "kitchen_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "kitchen_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Kitchen.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "kitchen_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Kitchen!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "kitchen_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "kitchen_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "kitchen_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "kitchen_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "kitchen_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "kitchen_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "kitchen_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "kitchen_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Kitchen.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "kitchen_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Kitchen!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "boys_dont_cry_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "boys_dont_cry_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "boys_dont_cry_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "boys_dont_cry_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys don't cry.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "boys_dont_cry_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Boys don't cry!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "boys_dont_cry_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "boys_dont_cry_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "boys_dont_cry_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "boys_dont_cry_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "boys_dont_cry_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys don't cry.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "boys_dont_cry_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Boys don't cry!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "boys_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "boys_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "boys_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "boys_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "boys_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "boys_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "boys_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "boys_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Boys.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "boys_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Boys!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "boys_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "boys_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "boys_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "boys_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "boys_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "boys_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "boys_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "boys_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Boys.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "boys_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Boys!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "dont_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "dont_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "dont_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "dont_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "dont_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "dont_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "dont_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dont_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Don't.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "dont_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Don't!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "dont_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "dont_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "dont_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "dont_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "dont_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "dont_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "dont_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dont_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Don't.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "dont_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Don't!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "cry_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "cry_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "cry_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "cry_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "cry_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "cry_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "cry_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cry_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cry.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "cry_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Cry!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "cry_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "cry_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "cry_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "cry_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "cry_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "cry_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "cry_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cry_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cry.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "cry_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Cry!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "girls_kitchen_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "girls_kitchen_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "girls_kitchen_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_ravi_6",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "girls_kitchen_ravi_7",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Girls. Kitchen.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "girls_kitchen_ravi_x",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\">Girls! Kitchen!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "girls_kitchen_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 0.75,
+"pitch": 0.85
+},
+{
+"id": "girls_kitchen_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 0.85,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 0.9
+},
+{
+"id": "girls_kitchen_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.15,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.3,
+"pitch": 1.0
+},
+{
+"id": "girls_kitchen_heera_6",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "girls_kitchen_heera_7",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Girls. Kitchen.</voice></speak>",
+"rate": 1.5,
+"pitch": 1.1
+},
+{
+"id": "girls_kitchen_heera_x",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\">Girls! Kitchen!</prosody></voice></speak>",
+"rate": 1.0,
+"pitch": 1.15
+},
+{
+"id": "rockstar_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "rockstar_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "rockstar_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "rockstar_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "rockstar_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "rockstar_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "rockstar_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "rockstar_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "rockstar_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "rockstar_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "rockstar_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "rockstar_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "rockstar_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "rockstar_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Rockstar!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "rockstar_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "rockstar_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Rockstar!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "rockstar_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Rockstar!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "rockstar_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Rockstar!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "cricketer_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cricketer_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "cricketer_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "cricketer_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "cricketer_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "cricketer_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "cricketer_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cricketer_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "cricketer_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "cricketer_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "cricketer_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "cricketer_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "cricketer_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cricketer_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Cricketer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "cricketer_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cricketer_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Cricketer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "cricketer_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Cricketer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "cricketer_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Cricketer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "painter_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "painter_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "painter_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "painter_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "painter_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "painter_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "painter_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "painter_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "painter_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "painter_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "painter_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "painter_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "painter_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "painter_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Painter!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "painter_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "painter_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Painter!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "painter_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Painter!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "painter_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Painter!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "filmmaker_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "filmmaker_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "filmmaker_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "filmmaker_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "filmmaker_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "filmmaker_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "filmmaker_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "filmmaker_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "filmmaker_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "filmmaker_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "filmmaker_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "filmmaker_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "filmmaker_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "filmmaker_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Filmmaker!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "filmmaker_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "filmmaker_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Filmmaker!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "filmmaker_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Filmmaker!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "filmmaker_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Filmmaker!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "coder_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "coder_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "coder_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "coder_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "coder_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "coder_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "coder_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "coder_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "coder_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "coder_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "coder_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "coder_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "coder_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "coder_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Coder!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "coder_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "coder_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Coder!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "coder_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Coder!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "coder_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Coder!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "doctorj_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctorj_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "doctorj_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "doctorj_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "doctorj_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "doctorj_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "doctorj_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctorj_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "doctorj_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "doctorj_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "doctorj_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "doctorj_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "doctorj_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctorj_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Doctor!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "doctorj_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctorj_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Doctor!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "doctorj_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Doctor!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "doctorj_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Doctor!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "dancer_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dancer_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "dancer_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "dancer_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "dancer_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "dancer_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "dancer_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dancer_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "dancer_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "dancer_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "dancer_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "dancer_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "dancer_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dancer_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Dancer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "dancer_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dancer_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Dancer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "dancer_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Dancer!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "dancer_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Dancer!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "anything_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "anything_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "anything_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "anything_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "anything_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "anything_ravi_5",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "anything_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "anything_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.25
+},
+{
+"id": "anything_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.5,
+"pitch": 1.3
+},
+{
+"id": "anything_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.75,
+"pitch": 1.35
+},
+{
+"id": "anything_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.25,
+"pitch": 1.45
+},
+{
+"id": "anything_heera_5",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "anything_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "anything_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Anything!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "anything_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "anything_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Anything!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "anything_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Anything!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.2
+},
+{
+"id": "anything_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Anything!</voice></speak>",
+"rate": 1.4,
+"pitch": 1.3
+},
+{
+"id": "class81_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "builtdiff_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "built_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "different_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "class81_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "builtdiff_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "built_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "different_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class eighty-one!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "builtdiff_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "built_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "different_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "class81_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class eighty-one!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "builtdiff_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "built_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "different_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "class81_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "builtdiff_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "built_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "different_ravi_4",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "c81w0_ravi",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Class!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w1_ravi",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Eighty!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w2_ravi",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">One!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w3_ravi",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Eighty one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "builtdiff_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "built_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "different_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "class81_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "builtdiff_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "built_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "different_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class eighty-one!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "builtdiff_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "built_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "different_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "class81_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class eighty-one!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "builtdiff_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "built_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "different_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "class81_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "builtdiff_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "built_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "different_heera_4",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "c81w0_heera",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Class!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w1_heera",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Eighty!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w2_heera",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">One!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w3_heera",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Eighty one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "builtdiff_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "built_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "different_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "class81_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "builtdiff_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "built_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "different_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class eighty-one!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "builtdiff_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "built_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "different_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "class81_david_3",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class eighty-one!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "builtdiff_david_3",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "built_david_3",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "different_david_3",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "class81_david_4",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "builtdiff_david_4",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "built_david_4",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "different_david_4",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "c81w0_david",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Class!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w1_david",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Eighty!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w2_david",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">One!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w3_david",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Eighty one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "builtdiff_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "built_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "different_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "class81_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "builtdiff_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "built_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "different_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class eighty-one!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "builtdiff_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "built_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "different_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "class81_zira_3",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class eighty-one!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "builtdiff_zira_3",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "built_zira_3",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "different_zira_3",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "class81_zira_4",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "builtdiff_zira_4",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "built_zira_4",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "different_zira_4",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "c81w0_zira",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Class!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w1_zira",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Eighty!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w2_zira",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">One!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w3_zira",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Eighty one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "builtdiff_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "built_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "different_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "class81_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "builtdiff_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "built_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "different_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "class81_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class eighty-one!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "builtdiff_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "built_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "different_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Different!</voice></speak>",
+"rate": 0.85,
+"pitch": 1.2
+},
+{
+"id": "class81_mark_3",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class eighty-one!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "builtdiff_mark_3",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "built_mark_3",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "different_mark_3",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Different!</voice></speak>",
+"rate": 1.2,
+"pitch": 1.35
+},
+{
+"id": "class81_mark_4",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class eighty-one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "builtdiff_mark_4",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "built_mark_4",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Built!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "different_mark_4",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Different!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.45
+},
+{
+"id": "c81w0_mark",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Class!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w1_mark",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Eighty!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w2_mark",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">One!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "c81w3_mark",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Eighty one!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.25
+},
+{
+"id": "waaha_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waaha_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahb_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Wah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahb_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Wah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahc_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Waah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahc_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Waah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahd_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Wow!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahd_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Wow!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahe_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahe_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahf_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"ʋɑːɦ\">vaah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahf_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"ʋɑːɦ\">vaah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "hey_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Hey!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hey_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Hey!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yay_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Yay!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yay_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Yay!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "woo_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Woo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "woo_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Woo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oh_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Oh!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oh_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Oh!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yeah_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Yeah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yeah_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Yeah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "aww_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Aww.</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "aww_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Aww.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "haha_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Ha ha ha ha!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "haha_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Ha ha ha ha!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "hoi_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Hoy!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hoi_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Hoy!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oye_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Oye!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oye_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Oye!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "bravo_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Bravo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "bravo_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Bravo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "ah_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Aah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "ah_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Aah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "waaha_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waaha_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahb_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Wah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahb_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Wah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahc_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Waah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahc_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Waah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahd_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Wow!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahd_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Wow!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahe_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahe_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahf_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"ʋɑːɦ\">vaah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahf_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"ʋɑːɦ\">vaah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "hey_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Hey!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hey_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Hey!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yay_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Yay!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yay_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Yay!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "woo_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Woo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "woo_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Woo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oh_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Oh!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oh_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Oh!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yeah_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Yeah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yeah_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Yeah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "aww_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Aww.</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "aww_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Aww.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "haha_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Ha ha ha ha!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "haha_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Ha ha ha ha!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "hoi_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Hoy!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hoi_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Hoy!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oye_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Oye!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oye_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Oye!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "bravo_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Bravo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "bravo_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Bravo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "ah_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Aah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "ah_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Aah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "waaha_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waaha_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahb_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Wah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahb_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Wah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahc_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Waah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahc_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Waah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahd_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Wow!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahd_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Wow!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahe_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahe_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "hey_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Hey!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hey_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Hey!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yay_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Yay!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yay_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Yay!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "woo_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Woo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "woo_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Woo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oh_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Oh!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oh_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Oh!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yeah_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Yeah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yeah_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Yeah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "aww_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Aww.</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "aww_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Aww.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "haha_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Ha ha ha ha!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "haha_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Ha ha ha ha!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "hoi_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Hoy!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hoi_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Hoy!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oye_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Oye!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oye_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Oye!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "bravo_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Bravo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "bravo_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Bravo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "ah_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Aah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "ah_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Aah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "waaha_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waaha_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahb_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Wah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahb_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Wah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahc_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Waah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahc_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Waah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahd_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Wow!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahd_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Wow!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahe_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahe_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "hey_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Hey!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hey_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Hey!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yay_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Yay!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yay_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Yay!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "woo_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Woo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "woo_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Woo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oh_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Oh!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oh_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Oh!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yeah_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Yeah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yeah_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Yeah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "aww_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Aww.</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "aww_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Aww.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "haha_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Ha ha ha ha!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "haha_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Ha ha ha ha!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "hoi_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Hoy!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hoi_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Hoy!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oye_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Oye!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oye_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Oye!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "bravo_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Bravo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "bravo_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Bravo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "ah_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Aah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "ah_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Aah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "waaha_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waaha_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahb_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Wah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahb_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Wah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahc_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Waah!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahc_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Waah!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahd_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Wow!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahd_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Wow!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "waahe_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 0.8,
+"pitch": 1.25
+},
+{
+"id": "waahe_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme> <phoneme alphabet=\"ipa\" ph=\"wɑː\">wah</phoneme>!</voice></speak>",
+"rate": 1.0,
+"pitch": 1.5
+},
+{
+"id": "hey_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Hey!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hey_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Hey!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yay_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Yay!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yay_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Yay!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "woo_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Woo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "woo_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Woo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oh_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Oh!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oh_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Oh!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "yeah_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Yeah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "yeah_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Yeah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "aww_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Aww.</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "aww_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Aww.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "haha_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Ha ha ha ha!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "haha_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Ha ha ha ha!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "hoi_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Hoy!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "hoi_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Hoy!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "oye_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Oye!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "oye_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Oye!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "bravo_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Bravo!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "bravo_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Bravo!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "ah_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Aah!</voice></speak>",
+"rate": 0.9,
+"pitch": 1.15
+},
+{
+"id": "ah_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Aah!</voice></speak>",
+"rate": 1.1,
+"pitch": 1.4
+},
+{
+"id": "lkk_ipa1_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa2_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa2_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa2_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt1_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">log kya kahenge</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt1_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">log kya kahenge</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt1_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">log kya kahenge</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt2_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loag kya kahengay?</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loag kya kahengay?</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loag kya kahengay?</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt3_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loge kyaa kahenge?</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt3_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loge kyaa kahenge?</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt3_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">loge kyaa kahenge?</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa1_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa2_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa2_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa2_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈɦeːn.ɡeː\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt1_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">log kya kahenge</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt1_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">log kya kahenge</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt1_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">log kya kahenge</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt2_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loag kya kahengay?</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loag kya kahengay?</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loag kya kahengay?</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt3_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loge kyaa kahenge?</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt3_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loge kyaa kahenge?</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt3_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">loge kyaa kahenge?</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa1_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt2_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa1_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt2_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_ipa1_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_ipa1_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\"><phoneme alphabet=\"ipa\" ph=\"loʊɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑ\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəˈheɪŋɡeɪ\">kahenge</phoneme></voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "lkk_txt2_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 0.8,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.0,
+"pitch": 1.0
+},
+{
+"id": "lkk_txt2_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">lohg kyah kuh-heng-gay</voice></speak>",
+"rate": 1.2,
+"pitch": 1.1
+},
+{
+"id": "walla_ravi_0",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Good morning everybody, how are you today? I am very happy to see all of you here. Please come and sit down.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.0
+},
+{
+"id": "walla_ravi_1",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Did you see that? It was so beautiful, I could not believe my eyes. Come here, look at this one, quickly.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.12
+},
+{
+"id": "walla_ravi_2",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Where is your brother? He went to get some tea and samosas. Tell him to bring some for me also, please.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.24
+},
+{
+"id": "walla_ravi_3",
+"voice": "Microsoft Ravi",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">What a lovely evening it is. The lights are wonderful, the music is wonderful, and everybody is dancing together.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.3599999999999999
+},
+{
+"id": "walla_heera_0",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Good morning everybody, how are you today? I am very happy to see all of you here. Please come and sit down.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.0
+},
+{
+"id": "walla_heera_1",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Did you see that? It was so beautiful, I could not believe my eyes. Come here, look at this one, quickly.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.12
+},
+{
+"id": "walla_heera_2",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Where is your brother? He went to get some tea and samosas. Tell him to bring some for me also, please.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.24
+},
+{
+"id": "walla_heera_3",
+"voice": "Microsoft Heera",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">What a lovely evening it is. The lights are wonderful, the music is wonderful, and everybody is dancing together.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.3599999999999999
+},
+{
+"id": "walla_david_0",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Good morning everybody, how are you today? I am very happy to see all of you here. Please come and sit down.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.0
+},
+{
+"id": "walla_david_1",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Did you see that? It was so beautiful, I could not believe my eyes. Come here, look at this one, quickly.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.12
+},
+{
+"id": "walla_david_2",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">Where is your brother? He went to get some tea and samosas. Tell him to bring some for me also, please.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.24
+},
+{
+"id": "walla_david_3",
+"voice": "Microsoft David",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft David\">What a lovely evening it is. The lights are wonderful, the music is wonderful, and everybody is dancing together.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.3599999999999999
+},
+{
+"id": "walla_zira_0",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Good morning everybody, how are you today? I am very happy to see all of you here. Please come and sit down.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.0
+},
+{
+"id": "walla_zira_1",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Did you see that? It was so beautiful, I could not believe my eyes. Come here, look at this one, quickly.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.12
+},
+{
+"id": "walla_zira_2",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">Where is your brother? He went to get some tea and samosas. Tell him to bring some for me also, please.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.24
+},
+{
+"id": "walla_zira_3",
+"voice": "Microsoft Zira",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Zira\">What a lovely evening it is. The lights are wonderful, the music is wonderful, and everybody is dancing together.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.3599999999999999
+},
+{
+"id": "walla_mark_0",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Good morning everybody, how are you today? I am very happy to see all of you here. Please come and sit down.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.0
+},
+{
+"id": "walla_mark_1",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Did you see that? It was so beautiful, I could not believe my eyes. Come here, look at this one, quickly.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.12
+},
+{
+"id": "walla_mark_2",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">Where is your brother? He went to get some tea and samosas. Tell him to bring some for me also, please.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.24
+},
+{
+"id": "walla_mark_3",
+"voice": "Microsoft Mark",
+"ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-US\"><voice name=\"Microsoft Mark\">What a lovely evening it is. The lights are wonderful, the music is wonderful, and everybody is dancing together.</voice></speak>",
+"rate": 1.1,
+"pitch": 1.3599999999999999
+}
+]

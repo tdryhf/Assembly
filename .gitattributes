@@ -1,0 +1,6 @@
+# Keep every file byte for byte (no line-ending changes).
+* -text
+
+# GitHub rejects normal files over 100 MiB, so this video is stored with Git LFS.
+# The pattern has no slash, so it also covers the copy in remotion-refine/original-output/.
+slide1-FINAL-5min-30fps.mp4 filter=lfs diff=lfs merge=lfs -text

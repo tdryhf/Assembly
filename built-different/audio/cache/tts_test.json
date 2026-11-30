@@ -1,0 +1,62 @@
+[
+ {
+  "id": "t_ravi_doctor_plain",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">Doctor.</voice></speak>"
+ },
+ {
+  "id": "t_ravi_engineer_slow",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody rate=\"-15%\" pitch=\"+10%\">Engineer.</prosody></voice></speak>"
+ },
+ {
+  "id": "t_ravi_lkk_plain",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\">log kya kahenge?</voice></speak>"
+ },
+ {
+  "id": "t_ravi_lkk_ipa",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>"
+ },
+ {
+  "id": "t_ravi_waah_ipa",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>"
+ },
+ {
+  "id": "t_ravi_built",
+  "voice": "Microsoft Ravi",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Ravi\"><prosody volume=\"x-loud\" pitch=\"+25%\">Built different!</prosody></voice></speak>"
+ },
+ {
+  "id": "t_heera_doctor_plain",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">Doctor.</voice></speak>"
+ },
+ {
+  "id": "t_heera_engineer_slow",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody rate=\"-15%\" pitch=\"+10%\">Engineer.</prosody></voice></speak>"
+ },
+ {
+  "id": "t_heera_lkk_plain",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\">log kya kahenge?</voice></speak>"
+ },
+ {
+  "id": "t_heera_lkk_ipa",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"loːɡ\">log</phoneme> <phoneme alphabet=\"ipa\" ph=\"kjɑː\">kya</phoneme> <phoneme alphabet=\"ipa\" ph=\"kəheːŋɡeː\">kahenge</phoneme></voice></speak>"
+ },
+ {
+  "id": "t_heera_waah_ipa",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><phoneme alphabet=\"ipa\" ph=\"wɑː\">waah</phoneme>!</voice></speak>"
+ },
+ {
+  "id": "t_heera_built",
+  "voice": "Microsoft Heera",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"en-IN\"><voice name=\"Microsoft Heera\"><prosody volume=\"x-loud\" pitch=\"+25%\">Built different!</prosody></voice></speak>"
+ }
+]

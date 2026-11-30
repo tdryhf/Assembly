@@ -1,0 +1,13 @@
+# Only things that can be rebuilt or must stay private are left out.
+# Everything else in the project is committed, including review frames, drafts and backups.
+
+# Dependencies (restore with `npm ci` inside remotion-refine/kya-banega)
+node_modules/
+
+# Python bytecode
+__pycache__/
+
+# Local tool settings and secrets
+.claude/
+.env
+.env.*
