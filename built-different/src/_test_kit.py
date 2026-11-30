@@ -1,5 +1,5 @@
 import sys, time
-sys.path.insert(0, r"F:\ASSEMBLIE\built-different\src")
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 from kit import *
 out = sys.argv[sys.argv.index('--') + 1]
 sc = reset()

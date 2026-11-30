@@ -12,8 +12,13 @@ import numpy as np
 from mathutils import Vector, Matrix, Euler, Quaternion
 from bpy_extras import anim_utils
 
-ROOT = r"F:\ASSEMBLIE\built-different"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))     # .../built-different (Windows or Linux)
 FONTS = r"C:\Windows\Fonts"
+FONT_DIRS = [os.path.join(ROOT, 'fonts'), FONTS,
+             os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\Windows\Fonts"), '/usr/share/fonts/truetype']
+# Windows fonts the shot scripts name -> open-licence stand-ins kept in built-different/fonts (OFL, licences alongside)
+FONT_ALIASES = {'impact.ttf': 'Anton-Regular.ttf', 'stencil.ttf': 'StardosStencil-Bold.ttf',
+                'coopbl.ttf': 'AlfaSlabOne-Regular.ttf', 'arialbd.ttf': 'BowlbyOne-Regular.ttf'}
 FPS = 24
 rad = math.radians
 TAU = math.tau
@@ -571,10 +576,10 @@ def lathe_me(profile, seg=64, name='lathe', angle=40, mat_z=None, cap=True):
         if len(idx) == len(me.polygons): me.polygons.foreach_set('material_index', idx)
     return me
 
-def lathe(profile, mat=None, seg=64, angle=40, mat_z=None, r=None, **kw):
-    """turned object. r -> round every profile corner with that radius first"""
+def lathe(profile, mat=None, seg=64, angle=40, mat_z=None, r=None, cap=True, **kw):
+    """turned object. r -> round every profile corner with that radius first. cap=False leaves the ends open (tubes, bells)"""
     if r: profile = fillet(profile, r)
-    return obj(lathe_me(profile, seg, kw.get('name', 'lathe'), angle, mat_z), mat=mat, **kw)
+    return obj(lathe_me(profile, seg, kw.get('name', 'lathe'), angle, mat_z, cap), mat=mat, **kw)
 
 def banded(profile, cuts, mats, seg=72, groove=.004, **kw):
     """Turned body in painted bands. cuts = heights where the colour changes (a tiny V groove is cut there);
@@ -755,10 +760,16 @@ def gear(mat=None, teeth=16, r=1.0, tooth=.14, depth=.16, hole=.16, spokes=5, ri
     return obj(gear_me(teeth, r, tooth, depth, hole, spokes, rim, bevel, upright), mat=mat, **kw)
 
 def font(name):
-    path = name if os.path.isabs(name) else os.path.join(FONTS, name)
-    if not os.path.exists(path):
-        path = os.path.join(os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\Windows\Fonts"), name)
-    return bpy.data.fonts.load(path, check_existing=True)
+    """The bundled open-licence font for that name (built-different/fonts) wins on every machine, so a sign looks
+    identical whether it is rendered on Windows or Linux. Anything else is looked up in the system font folders."""
+    if os.path.isabs(name) and os.path.exists(name):
+        return bpy.data.fonts.load(name, check_existing=True)
+    for n in (FONT_ALIASES.get(name.lower()), name):
+        if not n: continue
+        for d in FONT_DIRS:
+            p = os.path.join(d, n)
+            if os.path.exists(p): return bpy.data.fonts.load(p, check_existing=True)
+    raise FileNotFoundError('font %s (looked in %s)' % (name, FONT_DIRS))
 
 def _text_raw(s, fnt, size, depth, bevel, bres, spacing, res):
     cu = bpy.data.curves.new('txt', 'FONT'); cu.body = s; cu.font = font(fnt); cu.size = size
@@ -867,12 +878,12 @@ def planks(w, d, mat=None, pw=.22, th=.05, gap=.008, seed=2, lengths=(1.2, 2.6),
     tile(box_me((1, pw, th), .004, 1), M, 'boards', R, mat or wood(axis='X'), parent=grp)
     return grp
 
-def rivets(points, r=.018, mat=None, normal=(0, -1, 0), **kw):
+def rivets(points, r=.018, mat=None, normal=(0, -1, 0), name='rivets', **kw):
     """domed rivets at 3D points, facing `normal`"""
     prof = [(r, 0)] + [(r * math.cos(a), r * .62 * math.sin(a)) for a in np.linspace(.15, math.pi / 2, 5)]
     me = lathe_me(prof, 12, 'rivet', 180)
     q = Vector((0, 0, 1)).rotation_difference(Vector(normal)).to_matrix().to_4x4()
-    return tile(me, [Matrix.Translation(Vector(p)) @ q for p in points], 'rivets', None, mat or metal('iron'), **kw)
+    return tile(me, [Matrix.Translation(Vector(p)) @ q for p in points], name, None, mat or metal('iron'), **kw)
 
 def line_pts(a, b, n):
     a, b = Vector(a), Vector(b); return [a.lerp(b, i / (n - 1)) for i in range(n)]
@@ -1137,11 +1148,17 @@ QUALITY = {
 def setup_render(q='preview', f0=0, f1=0, mblur=True, spp=None, bounces=8, pct=None):
     sc = bpy.context.scene; r = sc.render; r.engine = 'CYCLES'; cy = sc.cycles; Q = QUALITY[q]
     p = bpy.context.preferences.addons['cycles'].preferences
-    p.compute_device_type = 'OPTIX'
-    try: p.refresh_devices()
-    except Exception: p.get_devices()
-    for d in p.devices: d.use = (d.type == 'OPTIX')
-    cy.device = 'GPU'
+    gpu = False
+    if os.environ.get('BD_DEVICE', '').upper() != 'CPU':        # BD_DEVICE=CPU forces CPU
+        try:
+            p.compute_device_type = 'OPTIX'
+            try: p.refresh_devices()
+            except Exception: p.get_devices()
+            for d in p.devices: d.use = (d.type == 'OPTIX')
+            gpu = any(d.type == 'OPTIX' for d in p.devices)
+        except Exception: gpu = False
+    cy.device = 'GPU' if gpu else 'CPU'
+    if not gpu: r.threads_mode = 'AUTO'
     r.resolution_x, r.resolution_y, r.resolution_percentage = 1920, 1080, pct or Q['pct']
     r.fps = FPS; sc.frame_start, sc.frame_end = f0, f1
     cy.samples = spp or Q['spp']; cy.use_adaptive_sampling = True; cy.adaptive_threshold = Q['noise']; cy.adaptive_min_samples = 16

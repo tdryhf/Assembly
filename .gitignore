@@ -11,3 +11,9 @@ __pycache__/
 .claude/
 .env
 .env.*
+
+# Film renders: raw EXRs and per-frame PNGs are rebuilt by the shot scripts.
+# The encoded previews (.mp4) and contact sheets in renders/ are committed.
+built-different/renders/**/*.exr
+built-different/renders/**/png/
+*.blend1
