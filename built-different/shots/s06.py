@@ -13,7 +13,7 @@ BOY = dict(girl=False, skin='beech', top='sky', bottom='indigo', trim='marigold'
 
 def build():
     sc = reset(); rng = random.Random(606)
-    hall('then', -8, 8, 2.6, seed=13, pillars_front=False, windows=False, lamps_x=[-2.5, 2.5])
+    hall('then', -11, 11, 2.6, seed=13, pillars_front=False, windows=False, lamps_x=[-2.5, 2.5])
     world('#1d2422', '#2c3631', '#0c0e0d', .3, mist=(5, 30))
     root, L, g = sign("BOYS DON'T CRY", 2.3, .5, (-.55, 2.4, 1.78), name='bdc')
     K = kid(BOY, 'boy', loc=(.25, 0, BELT_Z), rot=(0, 0, -8), mood='sad')

@@ -67,9 +67,9 @@ def build():
     area((0, -6, 2), (0, 0, 1.5), 6, 300, 6200, name='fill')
     point((.4, .5, 2.6), 30, 2400, .1, 'kitchenbulb')
     ball(.07, glow(kelvin(2400), 25), 16, 10, loc=(.4, .5, 2.65), name='kitchenbulb')
-    cam = camera((.1, -6.6, 2.0), (0, 0, 2.2), 35, 6)
-    bake_camera(cam, F0, F1, lambda f: tuple(Vector((.1, -6.6 + .35 * ease_io(seg(f, 0, F1)), 2.0)) + shake(f, [(SL, .045), (SN, .008)], 10, 6)),
-                lambda f: (0, 0, 2.2), focus=lambda f: (0, -.4, 1.6))
+    cam = camera((.1, -7.2, 2.2), (0, 0, 2.6), 35, 6)
+    bake_camera(cam, F0, F1, lambda f: tuple(Vector((.1, -7.2 + .35 * ease_io(seg(f, 0, F1)), 2.2)) + shake(f, [(SL, .045), (SN, .008)], 10, 6)),
+                lambda f: (0, 0, 2.6), focus=lambda f: (0, -.4, 1.6))
     return sc
 
 if __name__ == '__main__':

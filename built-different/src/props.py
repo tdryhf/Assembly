@@ -224,6 +224,7 @@ def press(era='then', loc=(0, 0, 0), label_l='DOCTOR', label_r='ENGINEER'):
     # option dial on the crown: two lamps and a needle
     H['lamp_l'] = glow('#ffd27a', .05, 'lampL'); H['lamp_r'] = glow('#ffd27a', .05, 'lampR')
     for s, lab, m in ((-1, label_l, H['lamp_l']), (1, label_r, H['lamp_r'])):
+        if not lab: continue
         r_, L, g = sign(lab, 2.2, .55, (s * 1.35, -.78, 8.95), '#BDB39A', 'stampred', 'impact.ttf', .06, era, root, frame=True, bolts=False, fill=.8, name='opt')
         ball(.16, m, 20, 12, parent=root, loc=(s * 1.35, -.82, 9.5), name='optlamp')
     return H
@@ -362,15 +363,15 @@ def hatch(era='then', word_a='GIRLS', word_b='KITCHEN'):
         box((.22, .4, 2.9), iron, .03, loc=(s * 1.19, -.85, 1.45), name='hatchpost')
     box((2.7, .45, .4), iron, .03, loc=(0, -.86, 2.95), name='lintel')
     # sign: WORD_A  ->  WORD_B
-    sa, La, ga = sign(word_a, 1.0, .42, (-.85, -1.15, 3.55), era=era, name='signA', fill=.84)
-    arrow_plate(.55, .3, enamel('stampred', .35, .2, .3, .3) if then else lacquer('vermilion'), loc=(-.02, -1.2, 3.55), name='signArrow')
-    H['signB'], H['signB_letters'], _ = sign(word_b, 1.25, .42, (.85, -1.15, 3.55), era=era, name='signB', fill=.84)
+    sa, La, ga = sign(word_a, 1.0, .42, (-.85, -1.43, 3.85), era=era, name='signA', fill=.84)
+    arrow_plate(.55, .3, enamel('stampred', .35, .2, .3, .3) if then else lacquer('vermilion'), loc=(-.02, -1.43, 3.85), name='signArrow')
+    H['signB'], H['signB_letters'], _ = sign(word_b, 1.25, .42, (.85, -1.43, 3.85), era=era, name='signB', fill=.84)
     # rolling shutter in front of the hatch
     sh = empty('shutter', None, (0, -1.12, 0)); H['shutter'] = sh
-    tile(box_me((2.3, .05, .13), .015, 2), [TRS((0, 0, 3.0 + i * .14)) for i in range(18)], 'shutter_slats', None,
+    tile(box_me((2.3, .05, .13), .015, 2), [TRS((0, 0, 3.0 + i * .14)) for i in range(19)], 'shutter_slats', None,
          enamel('#5b5f58', .45, chips=.35, rust=.6, grime=.65, coat=.2, streaks=.9) if then else lacquer('sky'), parent=sh)
     box((2.35, .09, .12), iron, .02, parent=sh, loc=(0, 0, 2.94), name='shutter_bar')
-    box((2.8, .5, 2.3), iron, .03, loc=(0, -1.12, 4.35), name='shutter_box')
+    box((2.8, .5, 2.6), iron, .03, loc=(0, -1.12, 4.45), name='shutter_box')
     return H
 
 # ------------------------------------------------------------------ the die, pre-broken (S11)
@@ -425,3 +426,21 @@ def bell_shards(mat, parent=None, loc=(0, 0, 0), na=9, bands=(0.0, .38, .8, 1.22
                 pts.append((math.cos(a) * (R(z0) + .004), math.sin(a) * (R(z0) + .004), z0 + rng.uniform(-.02, .02)))
             cracks.append(('h', b, -1, pts))
     return shards, cracks
+
+# ------------------------------------------------------------------ split-flap
+def flap_card(front, back, w=.62, h=.95, parent=None, name='card', ink='#F4F1EA', card='#141414'):
+    """a split-flap card: hinge (origin) across its middle, front glyph faces -Y, back glyph is upright after a 180 flip about X"""
+    root = empty(name, parent, (0, 0, 0))
+    cm = lacquer(card, grain=0, rough=.35, coat=.6)
+    im = lacquer(ink, grain=0, rough=.4, coat=.3)
+    box((w, .02, h), cm, .02, parent=root, loc=(0, 0, 0), name='cardbody')
+    if front:
+        g = text(front, im, 'impact.ttf', 1, .012, .003, 1, 1.0, 6, parent=root, loc=(0, -.012, 0), width=None)
+        k = (h * .78) / max(.001, g.dimensions.z) if g.dimensions.z else 1
+        g.scale = (k, 1, k)
+    if back:
+        g2 = text(back, im, 'impact.ttf', 1, .012, .003, 1, 1.0, 6, parent=root, loc=(0, .012, 0), rot=(180, 0, 0))
+        k = (h * .78) / max(.001, g2.dimensions.z) if g2.dimensions.z else 1
+        g2.scale = (k, 1, k)
+    box((w + .01, .03, .012), plain('#050505', .8), 0, parent=root, loc=(0, 0, 0), name='split')
+    return root

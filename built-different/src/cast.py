@@ -271,3 +271,32 @@ def blink(K, f0, f1, shut_fn):
         s0, w0 = tuple(e.scale), tuple(w.scale)
         bake(e, f0, f1, scale=lambda f, s0=s0: (s0[0] * (1 + .25 * shut_fn(f)), s0[1], s0[2] * (1 - .9 * shut_fn(f))))
         bake(w, f0, f1, scale=lambda f, w0=w0: (w0[0], w0[1], w0[2] * max(.02, 1 - shut_fn(f))))
+
+def clapper(parent=None):
+    g = _grp('clapper', parent)
+    box((.26, .03, .18), lacquer('#141414', grain=0), .008, parent=g, loc=(0, 0, .1), name='cl_board')
+    for i in range(4):
+        box((.04, .032, .03), lacquer('ivory', grain=0), .002, parent=g, loc=(-.09 + i * .065, -.002, .17), rot=(0, 30, 0), name='cl_stripe')
+    arm = empty('cl_arm', g, (-.13, 0, .2), (0, -20, 0))
+    box((.27, .03, .04), lacquer('#141414', grain=0), .006, parent=arm, loc=(.135, 0, .02), name='cl_top')
+    for i in range(4):
+        box((.04, .032, .03), lacquer('ivory', grain=0), .002, parent=arm, loc=(.04 + i * .065, -.002, .02), rot=(0, -30, 0), name='cl_stripe2')
+    return g
+
+def laptop(parent=None):
+    g = _grp('laptop', parent)
+    box((.32, .22, .02), metal('steel', .3), .008, parent=g, loc=(0, -.11, 0), name='lp_base')
+    sc_ = empty('lp_hinge', g, (0, 0, .01), (-100, 0, 0))
+    box((.32, .02, .21), metal('steel', .3), .008, parent=sc_, loc=(0, 0, .105), name='lp_lid')
+    box((.29, .005, .18), glow('#4FB3E0', 2.5, 'screen'), 0, parent=sc_, loc=(0, -.012, .105), name='lp_screen')
+    return g
+
+def stethoscope(parent=None):
+    g = _grp('stetho', parent)
+    pts = [(-.12, -.05, 0), (-.16, -.1, -.12), (-.08, -.17, -.24), (0, -.18, -.3), (.08, -.17, -.24), (.16, -.1, -.12), (.12, -.05, 0)]
+    tube(pts, lacquer('#1a1a1a', grain=0), .012, 8, smooth=4, parent=g, name='st_tube')
+    tube([(0, -.18, -.3), (.02, -.2, -.42)], lacquer('#1a1a1a', grain=0), .012, 8, parent=g, name='st_tube2')
+    cyl(.035, .02, metal('chrome', .1), .004, 20, parent=g, loc=(.02, -.21, -.44), rot=(90, 0, 0), name='st_disc')
+    return g
+
+DREAM_FN.update(clapper=clapper, laptop=laptop)
