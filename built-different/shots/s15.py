@@ -37,10 +37,10 @@ def build():
     def broot(f):
         t = ease_io(seg(f, HUG - 6, HUG))
         return (.25 + .12 * t, 0, BELT_Z)
-    bake(K['root'], F0, F1, loc=broot, rot=lambda f: (0, 0, lerp(-8, -55, ease_io(seg(f, HUG - 6, HUG + 2)))))
+    bake(K['root'], F0, F1, loc=broot, rot=lambda f: (0, 0, lerp(-8, 6, ease_io(seg(f, HUG - 6, HUG + 2)))))
     bake(K['head'], F0, F1, rot=lambda f: (lerp(8, -18, ease_io(seg(f, HUG - 4, HUG + 4))), 0, 4 * math.sin(f / 3) * (1 - seg(f, HUG, HUG + 4))))
-    bake(K['armL'], F0, F1, rot=lambda f: (lerp(-6, -95, ease_io(seg(f, HUG, HUG + 6))), lerp(6, -45, ease_io(seg(f, HUG, HUG + 6))), 0))
-    bake(K['armR'], F0, F1, rot=lambda f: (lerp(-6, -95, ease_io(seg(f, HUG, HUG + 6))), lerp(-6, 45, ease_io(seg(f, HUG, HUG + 6))), 0))
+    bake(K['armL'], F0, F1, rot=lambda f: (lerp(-6, -55, ease_io(seg(f, HUG, HUG + 6))), lerp(6, -35, ease_io(seg(f, HUG, HUG + 6))), 0))
+    bake(K['armR'], F0, F1, rot=lambda f: (lerp(-6, -55, ease_io(seg(f, HUG, HUG + 6))), lerp(-6, 35, ease_io(seg(f, HUG, HUG + 6))), 0))
     for k, m in K['mouth'].items():
         bake(m, F0, F1, hide=lambda f, k=k: (k != 'sad') if f < HUG + 6 else (k != 'happy'))
     blink(K, F0, F1, lambda f: .6 * ease_io(seg(f, HUG + 2, HUG + 8)))
@@ -71,14 +71,14 @@ def build():
         return (on.x - .15 * t * 6, on.y - .5 * t * 6, z if f < MF else .03 + .04 * math.exp(-(f - MF) / 2) * abs(math.sin((f - MF) * 1.8)))
     bake(M, F0, F1, loc=mloc, rot=lambda f: (lerp(0, -88, ease_in(seg(f, -2, MF), 1.5)), 0, lerp(-8, 25, seg(f, 0, MF))))
     # dad comes in from the right and hugs him
-    D = adult(DAD, 'dad', loc=(2.2, -.2, 0), rot=(0, 0, 90), moustache=True, mood='happy')
+    D = adult(DAD, 'dad', loc=(2.2, .34, BELT_Z), rot=(0, 0, -90), moustache=True, mood='happy')
     def dloc(f):
         t = ease_io(seg(f, HUG - 16, HUG - 1))
-        return (lerp(2.2, .8, t), lerp(-.2, -.05, t), .02 * abs(math.sin(f / 2.5)) * (1 - seg(f, HUG - 3, HUG)))
-    bake(D['root'], F0, F1, loc=dloc, rot=lambda f: (lerp(0, 18, ease_io(seg(f, HUG - 3, HUG + 4))), 0, lerp(70, 105, ease_io(seg(f, HUG - 8, HUG)))))
+        return (lerp(2.2, .82, t), .3, BELT_Z + .02 * abs(math.sin(f / 2.5)) * (1 - seg(f, HUG - 3, HUG)) - .36 * ease_io(seg(f, HUG - 5, HUG + 1)))
+    bake(D['root'], F0, F1, loc=dloc, rot=lambda f: (lerp(0, 5, ease_io(seg(f, HUG - 3, HUG + 4))), 0, lerp(-90, -40, ease_io(seg(f, HUG - 8, HUG)))))
     bake(D['armL'], F0, F1, rot=lambda f: (lerp(-10, -88, ease_io(seg(f, HUG - 6, HUG + 2))), lerp(10, -38, ease_io(seg(f, HUG - 2, HUG + 4))), 0))
     bake(D['armR'], F0, F1, rot=lambda f: (lerp(-10, -88, ease_io(seg(f, HUG - 6, HUG + 2))), lerp(-10, 38, ease_io(seg(f, HUG - 2, HUG + 4))), 0))
-    bake(D['head'], F0, F1, rot=lambda f: (lerp(0, 16, ease_io(seg(f, HUG - 3, HUG + 4))), 0, 0))
+    bake(D['head'], F0, F1, rot=lambda f: (lerp(0, 8, ease_io(seg(f, HUG - 3, HUG + 4))), lerp(0, -14, ease_io(seg(f, HUG - 3, HUG + 4))), 0))
     blink(D, F0, F1, lambda f: .7 * ease_io(seg(f, HUG + 3, HUG + 9)))
     sun((.6, .7, -.45), 3.2, 4000, 2.0)
     area((-2.2, -3, 3), (0, 0, 1.2), 1.8, 300, 3800, name='key')

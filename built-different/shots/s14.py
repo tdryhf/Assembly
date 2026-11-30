@@ -34,7 +34,7 @@ def build():
     def rz(f):
         if f < LO: return BELT_Z + .22 * RS + .006 * math.sin(f * 3) * (f >= IG)
         t = (f - LO) / FPS
-        return BELT_Z + .22 * RS + 1.2 * t * t + .3 * t
+        return BELT_Z + .22 * RS + 3.6 * t * t + .9 * t
     bake(rk, F0, F1, loc=lambda f: (-.72, -.05, rz(f)), rot=lambda f: (0, 2 * math.sin(f * 2.1) * (f >= IG), 0))
     K = kid(GIRL, 'girl', loc=(-.3, -.12, BELT_Z), dream=False)
     lift = lambda f: rz(f) - (BELT_Z + .22 * RS)

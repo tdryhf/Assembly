@@ -91,9 +91,9 @@ def build():
     spot((0, -4.5, 7), (0, -.3, .6), 2500, 3600, 28, .5, .2, 'follow')
     sun((.5, .6, -.5), 2.5, 3800, 2.0)
     area((0, -9, 2), (0, 0, 2), 10, 400, 6200, name='fill')
-    cam = camera((0, -6.2, 1.2), (0, 0, 4.3), 16, 8)
-    bake_camera(cam, F0, F1, lambda f: tuple(Vector((0, -6.2 + .3 * ease_io(seg(f, 0, F1)), 1.2)) + shake(f, [(p, .012) for p in POPS[1:]] + [(POPS[-1], .04)], 9, 7)),
-                lambda f: (0, 0, 4.3), focus=lambda f: (0, -.6, 1.2))
+    cam = camera((0, -7.8, 1.5), (0, 0, 4.0), 16, 8)
+    bake_camera(cam, F0, F1, lambda f: tuple(Vector((0, -7.8 + .3 * ease_io(seg(f, 0, F1)), 1.5)) + shake(f, [(p, .012) for p in POPS[1:]] + [(POPS[-1], .04)], 9, 7)),
+                lambda f: (0, 0, 4.0), focus=lambda f: (0, -.6, 1.2))
     return sc
 
 if __name__ == '__main__':
