@@ -107,12 +107,14 @@ def kid(spec=None, name='kid', parent=None, loc=(0, 0, 0), rot=(0, 0, 0), scale=
     body = obj(body_me.copy(), 'body', mats, root)
     head = ball(1.0, head_mat(S['skin'], S['hair_c'], S['hair'], .55), 40, 28, parent=root, loc=(0, 0, .80), scale=.19, name='head')
     eye = lacquer('#0b0908', grain=0, coat_rough=.03)
+    eyes = []
     for s in (-1, 1):
         p = _sphere_pt(s * .34, .04, .985)
         e = ball(1.0, eye, 16, 10, parent=head, loc=p, scale=(.135, .135, .17), name='eye')
         e.rotation_euler = (0, 0, s * .34)
         w = ball(1.0, lacquer('#F3EBDD', grain=0), 20, 12, parent=head, loc=_sphere_pt(s * .34, .04, .965), scale=(.20, .07, .245), name='eyewhite')
         w.rotation_euler = (0, 0, s * .34)
+        eyes.append((e, w))
     mouths = {}
     for kind in ('happy', 'sad', 'flat', 'o'):
         m = tube(_mouth_path(kind), plain('#2a0c08', .35), .045, 8, closed=(kind == 'o'), parent=head, name='mouth_' + kind)
@@ -138,7 +140,8 @@ def kid(spec=None, name='kid', parent=None, loc=(0, 0, 0), rot=(0, 0, 0), scale=
         a.rotation_euler = (0, rad(-s * 8), 0)
         h = ball(.052, sk, 20, 12, parent=a, loc=(0, 0, -.29), name='hand' + side)
         arms[side], hands[side] = a, h
-    K = dict(root=root, body=body, head=head, armL=arms['L'], armR=arms['R'], handL=hands['L'], handR=hands['R'], mouth=mouths, spec=S, dream=None)
+    K = dict(root=root, body=body, head=head, armL=arms['L'], armR=arms['R'], handL=hands['L'], handR=hands['R'], mouth=mouths, spec=S, dream=None,
+             eyes=eyes)
     if dream and S.get('dream'):
         hold = empty('hold', hands['R'], (0, 0, 0), (180, 0, 0), 1.45)      # dream +Z points out of the fist, along the arm
         DREAM_FN[S['dream']](parent=hold); K['dream'] = hold
@@ -260,3 +263,11 @@ def rollingpin(parent=None):
     return g
 
 DREAM_FN.update(toyrocket=toyrocket, rollingpin=rollingpin)
+
+
+def blink(K, f0, f1, shut_fn):
+    """shut_fn(f) -> 0 open .. 1 shut (squeezed into a painted line)"""
+    for e, w in K['eyes']:
+        s0, w0 = tuple(e.scale), tuple(w.scale)
+        bake(e, f0, f1, scale=lambda f, s0=s0: (s0[0] * (1 + .25 * shut_fn(f)), s0[1], s0[2] * (1 - .9 * shut_fn(f))))
+        bake(w, f0, f1, scale=lambda f, w0=w0: (w0[0], w0[1], w0[2] * max(.02, 1 - shut_fn(f))))

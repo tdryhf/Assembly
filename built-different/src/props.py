@@ -372,3 +372,56 @@ def hatch(era='then', word_a='GIRLS', word_b='KITCHEN'):
     box((2.35, .09, .12), iron, .02, parent=sh, loc=(0, 0, 2.94), name='shutter_bar')
     box((2.8, .5, 2.3), iron, .03, loc=(0, -1.12, 4.35), name='shutter_box')
     return H
+
+# ------------------------------------------------------------------ the die, pre-broken (S11)
+def bell_shards(mat, parent=None, loc=(0, 0, 0), na=9, bands=(0.0, .38, .8, 1.22, 1.62), seed=3, th=.05):
+    """the die bell as shards that fit together exactly. Returns (shards[list of (obj, centre, band, seg)], crack_paths)."""
+    rng = random.Random(seed)
+    def R(z): return .62 + .04 * min(1, z / 1.6)
+    nb = len(bands) - 1
+    # jittered boundary angles per band edge (so cracks zig-zag)
+    A = [[TAU * (i + rng.uniform(-.22, .22)) / na for i in range(na)] for _ in range(nb)]
+    shards, cracks = [], []
+    for b in range(nb):
+        z0, z1 = bands[b], bands[b + 1]
+        for i in range(na):
+            a0 = A[b][i]; a1 = A[b][(i + 1) % na] + (TAU if i == na - 1 else 0)
+            steps = 6; zs = 4
+            bm = bmesh.new(); grid_o, grid_i = [], []
+            for kz in range(zs + 1):
+                z = z0 + (z1 - z0) * kz / zs
+                row_o, row_i = [], []
+                for ka in range(steps + 1):
+                    a = a0 + (a1 - a0) * ka / steps
+                    r = R(z)
+                    row_o.append(bm.verts.new((math.cos(a) * r, math.sin(a) * r, z)))
+                    row_i.append(bm.verts.new((math.cos(a) * (r - th), math.sin(a) * (r - th), z)))
+                grid_o.append(row_o); grid_i.append(row_i)
+            for kz in range(zs):
+                for ka in range(steps):
+                    bm.faces.new((grid_o[kz][ka], grid_o[kz][ka + 1], grid_o[kz + 1][ka + 1], grid_o[kz + 1][ka]))
+                    bm.faces.new((grid_i[kz][ka + 1], grid_i[kz][ka], grid_i[kz + 1][ka], grid_i[kz + 1][ka + 1]))
+            for kz in range(zs):
+                for ka in (0, steps):
+                    q = (grid_o[kz][ka], grid_o[kz + 1][ka], grid_i[kz + 1][ka], grid_i[kz][ka])
+                    bm.faces.new(q if ka == 0 else q[::-1])
+            for kz, ka_range in ((0, range(steps)), (zs, range(steps))):
+                for ka in ka_range:
+                    q = (grid_o[kz][ka], grid_i[kz][ka], grid_i[kz][ka + 1], grid_o[kz][ka + 1])
+                    bm.faces.new(q if kz == 0 else q[::-1])
+            bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+            me = finish(bm, 'shard', 50)
+            am = (a0 + a1) / 2; zm = (z0 + z1) / 2
+            c = Vector((math.cos(am) * R(zm), math.sin(am) * R(zm), zm))
+            me.transform(Matrix.Translation(-c))
+            ob = obj(me, 'shard', mat, parent, tuple(Vector(loc) + c))
+            shards.append((ob, c, b, i))
+            # the vertical crack on this shard's left edge (in the band), slightly outside the surface
+            cracks.append(('v', b, i, [(math.cos(a0) * (R(z) + .004), math.sin(a0) * (R(z) + .004), z) for z in np.linspace(z0, z1, 5)]))
+        if b > 0:
+            pts = []
+            for i in range(na * 3 + 1):
+                a = TAU * i / (na * 3)
+                pts.append((math.cos(a) * (R(z0) + .004), math.sin(a) * (R(z0) + .004), z0 + rng.uniform(-.02, .02)))
+            cracks.append(('h', b, -1, pts))
+    return shards, cracks
