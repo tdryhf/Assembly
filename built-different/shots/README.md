@@ -4,10 +4,10 @@ One script per shot. Each script builds the whole scene from code (`src/kit.py` 
 dreams, `src/sets.py` sets), animates it to `timeline.json`, renders multilayer EXRs and grades them to PNG with
 `tools/grade.py`. Nothing is hand-placed, so any frame can be re-rendered on its own.
 
-| Shot | Status | Frames | Script |
-|---|---|---|---|
-| S01 · EXT 1986 factory | built, draft animatic reviewed | 96 | `s01.py` |
-| S02 – S18 | to do | | |
+All 18 shots are built and rendered at animatic quality (`renders/<shot>/anim/`). See `../README.md` for what
+happens in each one, and `../renders/film/built_different_animatic.mp4` for the cut with sound.
+S01 has its own runner (it was written first); S02–S18 use `src/shot.py`. To re-cut the film after re-rendering:
+`python3 tools/edit_film.py` (it picks the best complete render of each shot: final > still > preview > anim > draft).
 
 ## Running
 
