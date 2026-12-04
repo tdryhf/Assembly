@@ -21,3 +21,6 @@ built-different/renders/**/png/
 built-different/audio/stems/
 # Thought of the Day: the renderer's intermediate chunks (deleted after every full render)
 thought-of-the-day/video/.chunks/
+
+# Parent notice posters: full-size PNG renders (211 MB) are rebuilt by `node tools/render.mjs --full`; final/ holds the JPEGs and PDF.
+parent-notice-posters/renders/

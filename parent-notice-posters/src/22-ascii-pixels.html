@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>22 · ASCII and pixels — Class 8-I assembly</title>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.k{font-family: 'Fira Code', monospace; font-size: 15px; font-weight: 600; letter-spacing: 0.06em; color: #4CFF8F}
+.v{font-family: 'VT323', monospace; font-size: 46px; line-height: 0.9; color: #E9FFF2; text-shadow: 0 0 12px rgba(76,255,143,0.35)}
+</style>
+</head>
+<body>
+<div id="poster" style="width: 1240px; height: 1754px; position: relative; overflow: hidden; background: #0A0E0C; font-family: 'Fira Code', monospace; color: #D9F7E6">
+  <img src="../tex/22-ascii.jpg" alt="" style="position: absolute; inset: 0; width: 1240px; height: 1754px">
+
+  <!-- terminal chrome -->
+  <div style="position: absolute; left: 0; right: 0; top: 0; height: 54px; background: #141A17; border-bottom: 1.5px solid #26332C; display: flex; align-items: center; justify-content: center">
+    <div style="position: absolute; left: 26px; top: 19px; display: flex; gap: 10px"><span style="width: 16px; height: 16px; border-radius: 50%; background: #FF5F57"></span><span style="width: 16px; height: 16px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 16px; height: 16px; border-radius: 50%; background: #28C840"></span></div>
+    <div style="font-size: 16px; font-weight: 500; color: #8FB3A0; letter-spacing: 0.04em">Class 8-I · Class Assembly</div>
+    <div style="position: absolute; right: 26px; font-size: 15px; font-weight: 500; color: #6E8F7E; letter-spacing: 0.08em">FOR PARENTS’ INFORMATION</div>
+  </div>
+
+  <div style="position: absolute; left: 76px; right: 76px; top: 84px; font-size: 20px; font-weight: 500; color: #8FB3A0"><span style="color: #4CFF8F">8-I@assembly</span>:<span style="color: #5B8CFF">~</span>$ ./class_assembly --class "8-I" --topic</div>
+
+  <div style="position: absolute; left: 70px; top: 120px; font-family: 'VT323', monospace; font-size: 168px; line-height: 0.82; color: #E9FFF2; text-shadow: 0 0 18px rgba(76,255,143,0.45), 0 0 2px rgba(233,255,242,0.6)">CHANGING<br>STEREOTYPES<span style="display: inline-block; width: 62px; height: 112px; margin-left: 14px; background: #4CFF8F; vertical-align: -6px; box-shadow: 0 0 18px rgba(76,255,143,0.7)"></span></div>
+
+  <div style="position: absolute; left: 76px; right: 76px; top: 404px; display: flex; gap: 22px; align-items: baseline; font-size: 21px; font-weight: 500">
+    <span style="color: #FFB547; font-weight: 700; letter-spacing: 0.12em">// OLD AND NEW</span>
+    <span style="color: #8FB3A0">rendering a new point of view<span style="color: #4CFF8F">…</span> old ASCII, new colour.</span>
+  </div>
+
+  <div style="position: absolute; left: 76px; right: 76px; top: 1036px; display: flex; flex-direction: column; gap: 28px">
+    <div style="font-size: 20px; font-weight: 500; color: #8FB3A0"><span style="color: #4CFF8F">8-I@assembly</span>:<span style="color: #5B8CFF">~</span>$ cat notice.txt</div>
+    <div style="font-size: 23px; line-height: 1.5; font-weight: 400; color: #D9F7E6"><span style="font-weight: 700; color: #FFFFFF">Dear Parents,</span> this is to inform you that <span style="font-weight: 700; color: #FFFFFF">Class 8-I</span> will present its class assembly on <span style="font-weight: 700; color: #FFB547">Changing Stereotypes: Old and New</span>.</div>
+    <div style="display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; padding: 20px 0 22px; border-top: 1.5px dashed rgba(76,255,143,0.6); border-bottom: 1.5px dashed rgba(76,255,143,0.25)">
+      <div style="display: flex; flex-direction: column; gap: 8px"><div class="k">date:</div><div class="v">Friday, 11 Dec 2026</div></div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><div class="k">time:</div><div class="v">9:05 – 9:25 AM</div></div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><div class="k">venue:</div><div class="v">MP Hall, HXLS</div></div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><div class="k">presented_by:</div><div class="v">Class 8-I</div></div>
+    </div>
+    <div style="display: grid; grid-template-columns: 280px 1fr; column-gap: 34px">
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <div class="k"># central_theme</div>
+        <div style="font-size: 21.5px; line-height: 1.5; font-weight: 400; color: #D9F7E6">A reflection on how perceptions evolve, norms dissolve, and people redefine what is considered normal.</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <div class="k"># key_messages</div>
+        <div style="display: flex; flex-direction: column; gap: 12px; font-size: 21.5px; line-height: 1.35; font-weight: 500; color: #E9FFF2">
+          <div style="display: flex; gap: 14px"><span style="flex: none; color: #FF5FD2; font-weight: 700">[1]</span><span>Old societal norms are fading.</span></div>
+          <div style="display: flex; gap: 14px"><span style="flex: none; color: #5B8CFF; font-weight: 700">[2]</span><span>Stereotypes are changing over time.</span></div>
+          <div style="display: flex; gap: 14px"><span style="flex: none; color: #2EC4F1; font-weight: 700">[3]</span><span>People are challenging inherited beliefs.</span></div>
+          <div style="display: flex; gap: 14px"><span style="flex: none; color: #3DDC97; font-weight: 700">[4]</span><span>Society is moving towards more inclusive realities.</span></div>
+          <div style="display: flex; gap: 14px"><span style="flex: none; color: #FFD84D; font-weight: 700">[5]</span><span>Perceptions of what is considered normal are evolving.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
