@@ -56,6 +56,9 @@ Matched pairs share their set and camera: S01/S18, S05/S14, S06/S15, S07/S16, S0
 
 ## Rendering the real thing (your PC, Blender 5.2, OptiX)
 
+**No PC with an NVIDIA card?** Render it on a free Google Colab GPU from your phone: `colab/README.md`
+(notebook `colab/Render_BUILT_DIFFERENT.ipynb`). Use the `hd` quality: 1080p, looks the same as `final`, about half the time.
+
 ```
 cd built-different
 bash tools/render_queue.sh final s01 s02 s03 s04 s05 s06 s07 s08 s09 s10 s11 s12 s13 s14 s15 s16 s17 s18

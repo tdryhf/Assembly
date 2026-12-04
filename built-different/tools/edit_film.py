@@ -22,12 +22,12 @@ try:
                 src = d; break
             mp4 = os.path.join(ROOT, 'renders', s['id'], q, '%s_%s.mp4' % (s['id'], q))
             if os.path.exists(mp4):          # PNGs gone (e.g. a fresh machine): use the shot's encoded MP4
-                d = os.path.join(tmp, 'mp4_' + s['id']); os.makedirs(d)
+                d = os.path.join(tmp, 'mp4_%s_%s' % (s['id'], q)); os.makedirs(d)
                 subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', mp4, '-start_number', '0',
                                 os.path.join(d, '%04d.png')], check=True)
-                if len(os.listdir(d)) == s['len']: src = d; break
+                if len(os.listdir(d)) == s['len']: src = d; label = os.path.relpath(mp4, ROOT); break
         if src is None: raise SystemExit('no complete render for ' + s['id'])
-        print(s['id'], '<-', os.path.relpath(src, ROOT))
+        print(s['id'], '<-', label if src.startswith(tmp) else os.path.relpath(src, ROOT))
         for f in range(s['len']):
             im = Image.open(os.path.join(src, '%04d.png' % f)).convert('RGB')
             if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
