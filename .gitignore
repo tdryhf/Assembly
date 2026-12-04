@@ -19,3 +19,5 @@ built-different/renders/**/png/
 *.blend1
 # Soundtrack stems (float, 64 MB) are rebuilt by audio/score.py in about 30 s; the master WAV is committed.
 built-different/audio/stems/
+# Thought of the Day: the renderer's intermediate chunks (deleted after every full render)
+thought-of-the-day/video/.chunks/

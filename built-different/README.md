@@ -6,7 +6,8 @@ ENGINEER, until a mother pulls STOP. In 2026 the same machine is the children's 
 Exact frames: `timeline.json`. Sound: `audio/BRIEF.md`.
 
 **PowerPoint:** `Class-8-I-Assembly.pptx`. Slide 1 is this film, full screen: it starts by itself and loops until you press
-→ or the clicker. Add the rest of the assembly slides after it.
+→ or the clicker. Add the rest of the assembly slides after it. (`tools/make_pptx.py` adds the four **Thought of the Day**
+slides after the film once their final videos are rendered: `../thought-of-the-day/`.)
 
 **Watch:** `renders/film/built_different_animatic.mp4`. The whole film with its soundtrack, at animatic quality
 (rendered at 480×270 on CPU, upscaled to 960×540). It loops: the last frame's grey smoke is S01's first frame.
@@ -22,7 +23,7 @@ Exact frames: `timeline.json`. Sound: `audio/BRIEF.md`.
 | `src/props.py` | Interior hall, conveyor, signs, neon, claws, the press, grey dolls and crowds, the colour-wave paint, bin, hatch, split-flap, mask… |
 | `src/shot.py` | The runner every shot uses (arguments, render loop, grading, look blending). |
 | `tools/grade.py` | EXR → graded picture: haze, bloom/halation, filmic tone curve, THEN / BREAK / NOW looks, grain. |
-| `tools/make_pptx.py` | Builds `Class-8-I-Assembly.pptx` around the film (auto-start, loop until stopped, no media controls). |
+| `tools/make_pptx.py` | Builds `Class-8-I-Assembly.pptx`: the film (auto-start, loop until stopped, no media controls), then the four Thought of the Day slides (auto-start, play once, hold the last frame). |
 | `tools/render_queue.sh`, `encode.sh`, `sheet.py` | Render whole shots in a row, encode MP4s, make contact sheets. |
 | `audio/score.py` | The whole soundtrack in one deterministic render (≈30 s): voices, effects on their frames, music, mix and master. |
 | `audio/built_different_master.wav` | The master: 48 kHz / 24-bit, exactly 2,784,000 samples, loops seamlessly. Measurements in `audio/QA.md`. |
