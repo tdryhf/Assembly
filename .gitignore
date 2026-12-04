@@ -19,3 +19,6 @@ built-different/renders/**/png/
 *.blend1
 # Soundtrack stems (float, 64 MB) are rebuilt by audio/score.py in about 30 s; the master WAV is committed.
 built-different/audio/stems/
+
+# Helpers RENDER_ON_PC.bat installs into Blender's Python (Pillow, python-pptx, ffmpeg)
+built-different/tools/_pylib/

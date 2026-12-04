@@ -56,6 +56,10 @@ Matched pairs share their set and camera: S01/S18, S05/S14, S06/S15, S07/S16, S0
 
 ## Rendering the real thing (your PC, Blender 5.2, OptiX)
 
+**Windows PC with an NVIDIA card (e.g. RTX 3060 Ti):** install Blender 5.2 and double-click `RENDER_ON_PC.bat`. It
+renders every shot at `hd` (resumable), then makes the film and the PowerPoint. Guide: `RENDER_ON_PC.md`. It runs
+`tools/render_film.py` with Blender's own Python, so nothing else needs installing.
+
 **No PC with an NVIDIA card?** Render it on a free Google Colab GPU from your phone: `colab/README.md`
 (notebook `colab/Render_BUILT_DIFFERENT.ipynb`). Use the `hd` quality: 1080p, looks the same as `final`, about half the time.
 

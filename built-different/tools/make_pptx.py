@@ -9,18 +9,19 @@ from pptx import Presentation
 from pptx.util import Emu, Inches
 from pptx.dml.color import RGBColor
 from pptx.oxml.ns import qn
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ff import ffmpeg, duration
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 opt = dict(x[2:].split('=', 1) for x in sys.argv[1:] if x.startswith('--') and '=' in x)
 video = os.path.join(ROOT, opt.get('video', 'renders/film/built_different_animatic.mp4'))
 out = os.path.join(ROOT, opt.get('out', 'Class-8-I-Assembly.pptx'))
 poster_frame = int(opt.get('poster', 1340))   # S18: CLASS 8-I ASSEMBLY / BUILT DIFFERENT
-dur_ms = int(round(float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of',
-                                                  'default=nw=1:nk=1', video]).decode()) * 1000))
+dur_ms = int(round(duration(video) * 1000))
 
 tmp = tempfile.mkdtemp()
 poster = os.path.join(tmp, 'poster.png')
-subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, '-vf', 'select=eq(n\\,%d)' % poster_frame, '-frames:v', '1', poster],
+subprocess.run([ffmpeg(), '-y', '-loglevel', 'error', '-i', video, '-vf', 'select=eq(n\\,%d)' % poster_frame, '-frames:v', '1', poster],
                check=True)
 
 prs = Presentation()
