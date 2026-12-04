@@ -124,6 +124,16 @@ def build(cam_cfg):
     asm = F['sign_letters'][:-4]
     xmax = max(o.location.x for o in asm); shift = 9.6 - xmax
     for o in asm: o.location.x += shift
+    # Anton's M is sharp in the notches: the sign's big bevel mitres them into spikes above the cap height. Trim them
+    # to the top of the E (ASSEMBLY -> A S S E M B L Y: E is 3, M is 4).
+    bpy.context.view_layer.update()
+    E_, M_ = asm[3], asm[4]
+    cap = max((E_.matrix_world @ v.co).z for v in E_.data.vertices)
+    mw = M_.matrix_world; mi = mw.inverted()
+    for v in M_.data.vertices:
+        w = mw @ v.co
+        if w.z > cap: w.z = cap; v.co = mi @ w
+    M_.data.update()
     cl = empty('class81', None, (-6.4, FY + .05, 14.2))
     box((6.6, .2, 2.6), lacquer('indigo', rough=.3), .06, parent=cl, loc=(0, .1, 0), name='c81board')
     letters('CLASS 8-I', lacquer('ivory', rough=.25), 'impact.ttf', 1, .25, .03, 3, 1.05, 8, parent=cl, loc=(-.32, -.12, 0), width=5.1)
@@ -165,7 +175,10 @@ def build(cam_cfg):
     def proj(p): d = p[1] - cy_; return p[0] / d, (p[2] - cz_) / d
     # words to keep clear: (x0, x1, z0, z1, y of the plane)
     words = [(-bw / 2 - .1, bw / 2 + .1, BELT_Z - .05, B['top'] + .1, BOARD_Y - .1), (-.75, .75, B['top'], B['top'] + 1.3, BOARD_Y + .2), (-3.6, 3.6, 4.85, 6.25, 9.6), (-9.9, 9.9, 12.8, 15.7, 10.0)]
-    def clear(p):
+    # the same boxes with each plane set just BEHIND the face it guards, so nothing between the face and its plane slips
+    # through (a second pass after generation: the random sequence, and so the layout, stays the same)
+    strict = [w[:4] + (y,) for w, y in zip(words, (BOARD_Y + .02, BOARD_Y + .5, 9.68, 10.4))]
+    def clear(p, words=words):
         tx, tz = proj(p)
         for x0, x1, z0, z1, y in words:
             if p[1] > y: continue
@@ -178,15 +191,15 @@ def build(cam_cfg):
         while len(M) < 70:
             y = rng.uniform(-3.5, 9.0); x = rng.uniform(-1, 1) * (4.4 + y * .7); z = rng.uniform(.8, 2.8 + y * 1.0)
             if not clear((x, y, z)): continue
-            M.append(TRS((x, y, z), (rng.uniform(0, 360), rng.uniform(0, 360), rng.uniform(0, 360)), rng.uniform(.8, 1.3)))
-        tile(conf_me, M, 'confetti', None, paper(c, .1, .5, .35))
+            M.append(((x, y, z), TRS((x, y, z), (rng.uniform(0, 360), rng.uniform(0, 360), rng.uniform(0, 360)), rng.uniform(.8, 1.3))))
+        tile(conf_me, [m for q, m in M if clear(q, strict)], 'confetti', None, paper(c, .1, .5, .35))
         G_ = []
         for k in range(160):
             y = rng.uniform(-4.5, 9.0); x = rng.uniform(-1, 1) * (3.5 + y * .7 + 2.5)
             z = BELT_Z + .003 if abs(x) < 1.0 else .003
             if not clear((x, y, z + .02)): continue
-            G_.append(TRS((x, y, z), (90, 0, rng.uniform(0, 360)), rng.uniform(.8, 1.3)))
-        tile(conf_me, G_, 'confetti_floor', None, paper(c, .1, .5, .35))
+            G_.append(((x, y, z + .02), TRS((x, y, z), (90, 0, rng.uniform(0, 360)), rng.uniform(.8, 1.3))))
+        tile(conf_me, [m for q, m in G_ if clear(q, strict)], 'confetti_floor', None, paper(c, .1, .5, .35))
     for k, p in enumerate(((-2.9, 12, 18.6), (2.3, 13, 20.6), (7.0, 12, 18.9), (-7.9, 13, 20.2))):
         ball(1.0, lacquer(['rani', 'sky', 'lemon', 'parrot'][k], grain=0, rough=.15), 24, 16, loc=p, scale=(.55, .55, .68), name='skyballoon')
         tube([p, (p[0] + .3, p[1], p[2] - 2.4)], plain('#EDE3CF', .7), .01, 4, name='skyballoonstring')
@@ -220,11 +233,17 @@ def build(cam_cfg):
         K = kid(kid_spec(2700 + j), 'beltdancer', loc=(.35 * (-1) ** j, y, BELT_Z + .05), rot=(0, 0, 10 * (-1) ** j))
         pose(K, **POSES['up'])
     bpy.context.view_layer.update()
-    for K, (p, sc_, tilt) in zip(flyers, (((-5.2, 12, 19.2), 5.0, 18), ((4.6, 13, 21.2), 4.6, -14), ((.8, 15, 22.6), 3.8, 8))):
+    # the roof sign spans the frame, so a whole string would cross its words: only the top of each string shows, running
+    # from the kite toward the child holding it and thinning away above the sign
+    cy_, cz_ = cam_cfg['loc'][1], cam_cfg['loc'][2]
+    for K, (p, sc_, tilt) in zip(flyers, (((-5.2, 12, 20.0), 5.0, 18), ((4.6, 13, 21.6), 4.6, -14), ((.8, 15, 22.8), 3.8, 8))):
         g = empty('skykite', None, p, (0, tilt, 0), sc_)
         kite(parent=g)
         hand = K['handR'].matrix_world.translation.copy()
-        tube(catenary(hand, Vector(p) + Vector((0, 0, .04 * sc_)), 1.6, 40), plain('#F4EEDF', .7), .0045, 4, name='kitestring')
+        path = catenary(hand, Vector(p) + Vector((0, 0, .04 * sc_)), 1.6, 120)
+        path = [q for q in path if (q.z - cz_) / (q.y - cy_) > .77]
+        if len(path) > 3:
+            tube(path, plain('#F4EEDF', .7), lambda t: .0045 * smoothstep(t / .7), 4, name='kitestring')
     # --- camera: level, with lens shift (verticals stay straight, like a poster should)
     c = cam_cfg
     cam = camera(c['loc'], (c['loc'][0], c['loc'][1] + 10, c['loc'][2]), 50, None)
