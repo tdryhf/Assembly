@@ -18,6 +18,7 @@ built-different/renders/**/*.exr
 built-different/renders/**/png/
 # Poster: the raw render is rebuilt by poster/poster.py; the graded PNGs are committed.
 built-different/poster/renders/**/*.exr
+built-different/poster/renders/final/
 *.blend1
 # Soundtrack stems (float, 64 MB) are rebuilt by audio/score.py in about 30 s; the master WAV is committed.
 built-different/audio/stems/
