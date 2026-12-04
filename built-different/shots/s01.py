@@ -260,12 +260,13 @@ def main():
         except Exception as e: print('no grading:', e)
     for f in frames(A.frames):
         sc.frame_set(f)
-        path = os.path.join(out, '%04d.exr' % f); sc.render.filepath = path
+        path = exr_path(out, SHOT, f); sc.render.filepath = path
         t = time.time(); bpy.ops.render.render(write_still=True)
         msg = 'frame %d  %.1fs' % (f, time.time() - t)
         if grade:
             rgb, mist = grade.read_exr(path)
             grade.write(os.path.join(out, 'png', '%04d.png' % f), grade.grade_array(rgb, mist, 'then', f))
+            if os.environ.get('BD_EXR_DIR'): os.remove(path)
         print(msg, flush=True)
 
 if __name__ == '__main__':

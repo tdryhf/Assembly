@@ -1142,22 +1142,33 @@ QUALITY = {
     'anim':    dict(pct=25, spp=14, noise=.12),     # whole-film animatic on CPU
     'draft':   dict(pct=34, spp=20, noise=.12),
     'preview': dict(pct=50, spp=64, noise=.05),
+    'hd':      dict(pct=100, spp=96, noise=.03),     # full 1080p, fewer samples (free Colab GPU)
     'still':   dict(pct=100, spp=192, noise=.015),
     'final':   dict(pct=100, spp=224, noise=.018),
 }
+
+def exr_path(out, sid, f):
+    """EXR next to the PNGs, or in $BD_EXR_DIR/<shot>/ (a scratch disk; each EXR is deleted once graded)"""
+    d = os.environ.get('BD_EXR_DIR')
+    if not d: return os.path.join(out, '%04d.exr' % f)
+    d = os.path.join(d, sid); os.makedirs(d, exist_ok=True)
+    return os.path.join(d, '%04d.exr' % f)
 
 def setup_render(q='preview', f0=0, f1=0, mblur=True, spp=None, bounces=8, pct=None):
     sc = bpy.context.scene; r = sc.render; r.engine = 'CYCLES'; cy = sc.cycles; Q = QUALITY[q]
     p = bpy.context.preferences.addons['cycles'].preferences
     gpu = False
-    if os.environ.get('BD_DEVICE', '').upper() != 'CPU':        # BD_DEVICE=CPU forces CPU
+    want = os.environ.get('BD_DEVICE', '').upper()               # BD_DEVICE=CPU forces CPU, =CUDA skips OptiX
+    for kind in ([] if want == 'CPU' else ['CUDA'] if want == 'CUDA' else ['OPTIX', 'CUDA']):
         try:
-            p.compute_device_type = 'OPTIX'
+            p.compute_device_type = kind
             try: p.refresh_devices()
             except Exception: p.get_devices()
-            for d in p.devices: d.use = (d.type == 'OPTIX')
-            gpu = any(d.type == 'OPTIX' for d in p.devices)
-        except Exception: gpu = False
+            for d in p.devices: d.use = (d.type == kind)
+            names = [d.name for d in p.devices if d.type == kind]
+            if names: gpu = True; print('render device: %s %s' % (kind, ', '.join(names)), flush=True); break
+        except Exception: pass
+    if not gpu: print('render device: CPU', flush=True)
     cy.device = 'GPU' if gpu else 'CPU'
     if not gpu: r.threads_mode = 'AUTO'
     r.resolution_x, r.resolution_y, r.resolution_percentage = 1920, 1080, pct or Q['pct']

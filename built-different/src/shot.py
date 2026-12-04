@@ -75,10 +75,11 @@ def run(sid, build, look='then', default_frames=None):
         except Exception as e: print('no grading:', e)
     for f in parse_frames(A.frames or default_frames, T.N):
         sc.frame_set(f)
-        path = os.path.join(out, '%04d.exr' % f); sc.render.filepath = path
+        path = exr_path(out, sid, f); sc.render.filepath = path
         t = time.time(); bpy.ops.render.render(write_still=True)
         if G:
             rgb, mist = G.read_exr(path)
             lk = look(f) if callable(look) else look
             G.write(os.path.join(out, 'png', '%04d.png' % f), G.grade_array(rgb, mist, lk, T.start + f))
+            if os.environ.get('BD_EXR_DIR'): os.remove(path)
         print('frame %d  %.1fs' % (f, time.time() - t), flush=True)
