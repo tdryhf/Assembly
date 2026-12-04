@@ -28,6 +28,7 @@ Exact frames: `timeline.json`. Sound: `audio/BRIEF.md`.
 | `audio/built_different_master.wav` | The master: 48 kHz / 24-bit, exactly 2,784,000 samples, loops seamlessly. Measurements in `audio/QA.md`. |
 | `renders/<shot>/anim/<shot>_anim.mp4` | Each shot's animatic. `renders/s01/draft/` is S01 at the higher draft quality. |
 | `fonts/` | Open-licence (OFL) fonts used for every sign, with their licences. |
+| `poster/` | **The assembly poster** (A4/A3 PDF, PNG, JPG, phone size): the S18 carnival with the date on S13's split-flap board, rendered from the same code. See `poster/README.md`. |
 
 ## The shots
 
