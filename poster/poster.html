@@ -5,422 +5,223 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Built Different Poster</title>
 <style>
-/* VOICE  occasion: a poster from Class 8-I to their parents, witty and warm
-   IDEA   a grey 1986 factory notice of "rules", corrected in marker by the kids and ripped open by a toy rocket
-   PICTURE the torn notice over a sunburst of holi colour, the rocket bursting through the tear
-   COLOUR soot grey paper + stamp red (THEN); marigold, rani pink, parrot green, peacock blue, vermilion, indigo (NOW)
-   TYPE   Big Shoulders Stencil (factory) / Big Shoulders Display (freed), Special Elite, Permanent Marker, Kalam
-   LAYOUT A-series portrait, 1240 x 1754 units; notice top 55 %, colour world below, letter band at the foot */
-@font-face{font-family:"BS Stencil";src:url(fonts/big-shoulders-stencil-display-latin-900-normal.woff2) format("woff2");font-weight:900}
-@font-face{font-family:"BS Display";src:url(fonts/big-shoulders-display-latin-900-normal.woff2) format("woff2");font-weight:900}
-@font-face{font-family:"BS Display";src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format("woff2");font-weight:800}
-@font-face{font-family:"Special Elite";src:url(fonts/special-elite-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Permanent Marker";src:url(fonts/permanent-marker-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Kalam";src:url(fonts/kalam-latin-400-normal.woff2) format("woff2");font-weight:400}
-@font-face{font-family:"Kalam";src:url(fonts/kalam-latin-700-normal.woff2) format("woff2");font-weight:700}
-@font-face{font-family:"Archivo Black";src:url(fonts/archivo-black-latin-400-normal.woff2) format("woff2")}
+/* VOICE  occasion, made by 13-14 year olds for their parents: deadpan, sharp, sincere at the end
+   IDEA   a game patch note for growing up: the 1986 factory build of kids vs the 2026 update
+   PICTURE a grid of identical grey NPC figures labelled DOCTOR / ENGINEER; an aura of colour wakes the middle of the crowd
+   COLOUR near-black, bone white, acid lime, hot rani magenta, orange, one cyan for the patch tags
+   TYPE   Archivo variable (extra-condensed 900 for the title, expanded for heads) + JetBrains Mono for everything typed
+   LAYOUT A-series portrait 1240 x 1754: title over the crowd, aura below it, patch notes, a signed note with a 1/1 barcode */
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin-standard-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:"JB Mono";src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"JB Mono";src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"JB Mono";src:url(fonts/jetbrains-mono-latin-800-normal.woff2) format("woff2");font-weight:800}
 html{color-scheme:dark}
-body{margin:0;background:#140b30;color:#fff3da;font:16px/1.5 Kalam,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#050506;color:#f3f1ea;font:16px/1.5 "JB Mono",ui-monospace,monospace;overflow-x:clip}
 main{padding:16px;display:grid;justify-items:center}
-#poster{display:block;width:100%;max-width:1240px;height:auto;aspect-ratio:1240/1754;box-shadow:0 10px 40px #0008}
+#poster{display:block;width:100%;max-width:1240px;height:auto;aspect-ratio:1240/1754}
 body.print main{padding:0}
-body.print #poster{max-width:none;box-shadow:none}
+body.print #poster{max-width:none}
 @page{size:210mm 297mm;margin:0}
-@media print{main{padding:0}#poster{width:210mm;height:297mm;max-width:none;box-shadow:none}}
+@media print{main{padding:0}#poster{width:210mm;height:297mm;max-width:none}}
 </style>
 </head>
 <body>
-<main><svg id="poster" viewBox="0 0 1240 1754" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Built Different: a 1986 factory notice of rules for children, corrected by Class 8-I and torn open by a rocket. Dear Mummy and Papa, thank you for pulling STOP."></svg></main>
+<main><svg id="poster" viewBox="0 0 1240 1754" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BUILT DIFFERENT. Patch notes from 1986 to 2026 by Class 8-I: a crowd of identical grey NPCs labelled doctor and engineer wakes up in colour. Mom, dad, you grew up on the assembly line; then you hit STOP so we wouldn't. Thank you."></svg></main>
 <script>
 {
-const W = 1240, H = 1754;
-let s = 1986;
+const W = 1240, H = 1754, MX = 56;
+let s = 2026;
 const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
 const R = (a, b) => a + (b - a) * rnd();
-const cv = document.createElement('canvas').getContext('2d');
-const meas = (t, f) => { cv.font = f; return cv.measureText(t).width; };
-const capH = f => { cv.font = f; return cv.measureText('H').actualBoundingBoxAscent; };
 const f1 = n => Math.round(n * 10) / 10;
+const NS = 'http://www.w3.org/2000/svg';
+const C = { bg: '#0a0a0b', ink: '#f3f1ea', npc: '#2c2c31', npcHi: '#3a3a41', lab: '#45454d', grey: '#8b8b94', lime: '#c8ff24', mag: '#ff2e88', orange: '#ff6b1c', cyan: '#4de1ff', red: '#ff3b30' };
+const AR = 'Archivo', MO = '"JB Mono"';
 
-const C = {
-  paper: '#c8c5ba', ink: '#1f1d1a', red: '#c21a2f',
-  mari: '#ffb213', mari2: '#ffa30b', verm: '#f2421c', rani: '#e2047c', parrot: '#24a548',
-  peacock: '#0b6fb6', indigo: '#1d1046', ivory: '#fff3da', plum: '#7b2cbf', teal: '#009e98', pink: '#ff5ea6', cobalt: '#2c4fd8'
+// exact widths come from the same SVG renderer that draws the poster
+const msvg = document.createElementNS(NS, 'svg'); msvg.setAttribute('style', 'position:absolute;left:-9999px;top:0;width:10px;height:10px'); document.body.appendChild(msvg);
+const mw = (t, fam, size, weight = 400, stretch = 100) => {
+  const el = document.createElementNS(NS, 'text');
+  el.setAttribute('font-family', fam); el.setAttribute('font-size', size); el.setAttribute('font-weight', weight);
+  el.setAttribute('style', `font-stretch:${stretch}%;white-space:pre`); el.textContent = t; msvg.appendChild(el);
+  const w = el.getComputedTextLength(); el.remove(); return w;
 };
-// marker inks, a little deeper so they read on grey paper
-const M = { pink: '#e0037a', green: '#13883a', blue: '#0a58ad', orange: '#e8520a', purple: '#6a24b8', teal: '#007f78' };
-const FT = '"Special Elite"', FM = '"Permanent Marker"', FS = '"BS Stencil"', FD = '"BS Display"', FH = 'Kalam', FA = '"Archivo Black"';
+// cap height of the real glyph (an SVG bbox would give the whole line box)
+const cv = document.createElement('canvas').getContext('2d');
+const capOf = (fam, size, weight) => { cv.font = `${weight} ${size}px ${fam}`; return { h: cv.measureText('H').actualBoundingBoxAscent }; };
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const T = (t, x, y, o = {}) => `<text x="${f1(x)}" y="${f1(y)}" font-family='${o.fam || MO}' font-size="${o.size || 20}" font-weight="${o.w || 400}" fill="${o.fill || C.ink}"${o.anchor ? ` text-anchor="${o.anchor}"` : ''}${o.ls ? ` letter-spacing="${o.ls}"` : ''} style="font-stretch:${o.st || 100}%;white-space:pre"${o.extra || ''}>${esc(t)}</text>`;
 
-/* ---------- the rip: where the grey notice ends ---------- */
-const ROCK = { x: 1080, y: 1000, a: -12 };            // rocket centre and tilt (degrees, nose up-left)
-const rad = ROCK.a * Math.PI / 180;
-const P = (lx, ly) => [ROCK.x + lx * Math.cos(rad) - ly * Math.sin(rad), ROCK.y + lx * Math.sin(rad) + ly * Math.cos(rad)];
-const ripBase = x => 1068 - 0.135 * x + 9 * Math.sin(x / 61 + .7) + 5 * Math.sin(x / 19 + 2) - 40 * Math.max(0, 1 - Math.abs(x - 1052) / 90);
-const rip = [];
-for (let x = W + 12; x >= -12;) {
-  let y = ripBase(x) + R(-3.2, 3.2);
-  if (rnd() < .07) y += R(5, 13);
-  rip.push([f1(x), f1(y)]);
-  x -= R(3.5, 9);
-}
-const fib = rip.map(([x, y]) => [x, f1(y + R(3, 11))]);
-const shape = pts => `M-12,-12 H${W + 12} ` + pts.map(([x, y]) => `L${x},${y}`).join(' ') + ' Z';
-const paperD = shape(rip), fibD = shape(fib);
-
-/* ---------- small drawing helpers ---------- */
-const strike = (x0, x1, y, col, w = 9) => {
-  const a = R(-3, 3), b = R(-3, 3), d = x1 - x0;
-  return `<path d="M${f1(x0 - 9)},${f1(y + a)} C${f1(x0 + d * .3)},${f1(y + a - 5)} ${f1(x0 + d * .7)},${f1(y + b + 5)} ${f1(x1 + 9)},${f1(y + b)}" stroke="${col}" stroke-width="${w}" stroke-linecap="round" fill="none" opacity="${w < 9 ? .82 : 1}"/>`;
+/* ---------- pictograms: one stick-built figure, many poses ---------- */
+const head = '<circle cx="0" cy="-38" r="11.5"/>', torso = '<rect x="-12.5" y="-25" width="25" height="38" rx="8"/>';
+const limbs = d => `<path d="${d}" fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const legs = 'M-6,12 L-7,46 M6,12 L7,46';
+const POSES = {
+  npc: { svg: limbs(`M-15,-20 L-18,11 M15,-20 L18,11 ${legs}`) },
+  up: { svg: limbs('M-14,-20 L-31,-54 M14,-20 L31,-54 M-6,12 L-13,46 M6,12 L13,46'), lab: 'WAAH!' },
+  wave: { svg: limbs(`M-15,-20 L-18,11 M15,-20 L27,-50 ${legs}`), lab: 'HI MOM' },
+  jump: { svg: limbs('M-14,-20 L-30,-46 M14,-20 L30,-46 M-6,12 L-17,27 L-9,40 M6,12 L17,27 L9,40'), dy: -9, lab: 'ATHLETE' },
+  dance: { svg: limbs('M-14,-20 L-35,-44 M14,-20 L37,-12 M-6,12 L-21,44 M6,12 L8,46'), lab: 'DANCER' },
+  guitar: { svg: limbs(`M-14,-20 L-21,0 L-2,6 M14,-20 L24,-4 L28,-26 ${legs}`) + '<ellipse cx="-4" cy="8" rx="15" ry="11" transform="rotate(-28 -4 8)"/><path d="M2,2 L36,-34" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/><rect x="31" y="-42" width="10" height="7" rx="2" transform="rotate(-45 36 -38)"/>', lab: 'ROCKSTAR' },
+  bat: { svg: limbs(`M-14,-20 L4,-26 M14,-20 L6,-26 M-6,12 L-14,46 M6,12 L12,46`) + '<path d="M5,-27 L24,-60" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M21,-56 L40,-90" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>', lab: 'CRICKETER' },
+  phones: { svg: limbs(`M-15,-20 L-22,-36 M15,-20 L18,11 ${legs}`) + '<path d="M-14,-40 A14,15 0 0 1 14,-40" fill="none" stroke="currentColor" stroke-width="4"/><rect x="-19" y="-45" width="8" height="13" rx="3"/><rect x="11" y="-45" width="8" height="13" rx="3"/>', lab: 'CODER' },
+  camera: { svg: limbs(`M-15,-20 L-10,-36 L4,-44 M15,-20 L20,-38 ${legs}`) + '<rect x="2" y="-52" width="26" height="17" rx="3"/><rect x="26" y="-48" width="8" height="9" rx="1.5"/>', lab: 'FILMMAKER' },
+  ball: { svg: limbs('M-15,-20 L-28,-4 M15,-20 L24,2 M-6,12 L-9,46 M6,12 L24,32') + '<circle cx="36" cy="38" r="9"/>', lab: 'FOOTBALL' },
+  brush: { svg: limbs(`M-15,-20 L-18,11 M15,-20 L34,-30 ${legs}`) + '<path d="M33,-31 L52,-56" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M50,-54 L56,-63" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>', lab: 'PAINTER' },
+  mic: { svg: limbs(`M-15,-20 L-18,11 M15,-20 L18,-2 L6,-26 ${legs}`) + '<circle cx="4" cy="-30" r="5.5"/>', lab: 'SINGER' },
+  doc: { svg: limbs(`M-15,-20 L-18,11 M15,-20 L18,11 ${legs}`) + `<path d="M-4,-7 H4 M0,-11 V-3" stroke="BG" stroke-width="3.2" stroke-linecap="round"/>`, lab: 'DOCTOR*' }
 };
-const scribble = (x0, x1, y, col) => {
-  let d = `M${x0 - 8},${y}`, x = x0 - 8, up = true;
-  while (x < x1 + 8) { x += R(16, 24); d += ` L${f1(Math.min(x, x1 + 10))},${f1(y + (up ? -15 : 13) + R(-3, 3))}`; up = !up; }
-  return `<path d="${d}" stroke="${col}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
-};
-const caret = (x, y, col) => `<path d="M${x - 13},${y + 20} L${x},${y - 2} L${x + 13},${y + 20}" stroke="${col}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
-const mtext = (t, x, y, size, col, rot = 0, anchor = 'start') =>
-  `<text x="${f1(x)}" y="${f1(y)}" font-family='${FM}' font-size="${size}" fill="${col}" text-anchor="${anchor}" transform="rotate(${rot} ${f1(x)} ${f1(y)})">${t}</text>`;
-const star = (x, y, r, col, rot = 0) => {
-  let d = '';
-  for (let i = 0; i < 10; i++) { const a = (i * 36 - 90 + rot) * Math.PI / 180, rr = i % 2 ? r * .45 : r; d += (i ? 'L' : 'M') + f1(x + rr * Math.cos(a)) + ',' + f1(y + rr * Math.sin(a)); }
-  return `<path d="${d}Z" fill="none" stroke="${col}" stroke-width="4.5" stroke-linejoin="round"/>`;
-};
-const heart = (x, y, sc, col, fill = 'none') =>
-  `<path transform="translate(${x} ${y}) scale(${sc})" d="M0,10 C-14,-4 -26,-14 -18,-26 C-11,-36 -2,-30 0,-22 C2,-30 11,-36 18,-26 C26,-14 14,-4 0,10 Z" fill="${fill}" stroke="${col}" stroke-width="${f1(4.5 / sc)}" stroke-linejoin="round"/>`;
-
-/* typewriter line made of measured segments, so marker edits can find each word */
-const tLine = (segs, x, y, size) => {
-  const font = `${size}px ${FT}`; let acc = '', out = '', box = {};
-  for (const sg of segs) {
-    const x0 = x + meas(acc, font); acc += sg.t; const x1 = x + meas(sg.gap ? acc : acc.replace(/\s+$/, ''), font);
-    if (sg.id) box[sg.id] = { x0, x1 };
-    if (!sg.gap) out += `<text x="${f1(x0)}" y="${y}" font-size="${size}" fill="${sg.col || C.ink}" style="white-space:pre">${sg.t.replace(/&/g, '&amp;')}</text>`;
-  }
-  return { out, box, end: x + meas(acc, font) };
-};
+const LIT = ['guitar', 'bat', 'phones', 'camera', 'ball', 'brush', 'mic', 'dance', 'jump', 'up', 'wave', 'doc'];
+const symbols = Object.entries(POSES).map(([k, p]) => `<symbol id="p-${k}" overflow="visible"><g fill="currentColor">${head}${torso}${p.svg}</g></symbol>`).join('');
 
 function build() {
-  /* ===== DEFS ===== */
   const U = 'filterUnits="userSpaceOnUse" x="-60" y="-60" width="1360" height="1874"';
   const defs = `<defs>
-  <filter id="fGrain" ${U} color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.7 0 0 0 -.72"/></filter>
-  <filter id="fLight" ${U} color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="17" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 .97  0 1.9 0 0 -1.02"/></filter>
-  <filter id="fBlotch" ${U} color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".0042 .0058" numOctaves="4" seed="11"/><feColorMatrix values="0 0 0 0 .30  0 0 0 0 .26  0 0 0 0 .18  2.3 0 0 0 -1.08"/></filter>
-  <filter id="fFiber" ${U}><feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="3" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="10" xChannelSelector="R" yChannelSelector="G"/></filter>
-  <filter id="fShadow" ${U}><feGaussianBlur stdDeviation="8"/></filter>
-  <filter id="fType" ${U}><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.6 0 0 0 2.25" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
-  <filter id="fWorn" ${U}><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="3" seed="31" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.4 0 0 0 2.75" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
-  <filter id="fStamp" ${U}><feTurbulence type="fractalNoise" baseFrequency=".3" numOctaves="3" seed="5" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.6 0 0 0 2.55" result="m"/><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="8" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/><feComposite in="d" in2="m" operator="in"/></filter>
-  <filter id="fMark" ${U}><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3.2" xChannelSelector="R" yChannelSelector="G"/></filter>
-  <filter id="fPowder" ${U} color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="3" seed="21" result="t"/><feDisplacementMap in="b" in2="t" scale="95" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="22" result="g"/><feColorMatrix in="g" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.6 0 0 0 .15" result="ga"/><feComposite in="d" in2="ga" operator="in"/></filter>
-  <filter id="fDrop" ${U} color-interpolation-filters="sRGB"><feDropShadow dx="5" dy="9" stdDeviation="6" flood-color="#5b1d00" flood-opacity=".38"/></filter>
-  <filter id="fDropDark" ${U} color-interpolation-filters="sRGB"><feDropShadow dx="6" dy="12" stdDeviation="9" flood-color="#2a1200" flood-opacity=".45"/></filter>
-  <filter id="fSoft" ${U}><feGaussianBlur stdDeviation="3"/></filter>
-  <radialGradient id="gGlow"><stop offset="0" stop-color="#fffbe8" stop-opacity=".95"/><stop offset=".25" stop-color="#ffe9a6" stop-opacity=".6"/><stop offset="1" stop-color="#ffd35a" stop-opacity="0"/></radialGradient>
-  <radialGradient id="gVig" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#3b352b" stop-opacity="0"/><stop offset="1" stop-color="#3b352b" stop-opacity=".42"/></radialGradient>
-  <radialGradient id="gCoffee"><stop offset=".8" stop-color="#6b4a25" stop-opacity="0"/><stop offset=".93" stop-color="#6b4a25" stop-opacity=".28"/><stop offset="1" stop-color="#6b4a25" stop-opacity="0"/></radialGradient>
-  <linearGradient id="gBody" x1="0" x2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset=".42" stop-color="#fbf0d8"/><stop offset=".78" stop-color="#e8d6b2"/><stop offset="1" stop-color="#c9b089"/></linearGradient>
-  <linearGradient id="gNose" x1="0" x2="1"><stop offset="0" stop-color="#ff4fa0"/><stop offset=".5" stop-color="#e2047c"/><stop offset="1" stop-color="#9c0055"/></linearGradient>
-  <linearGradient id="gFinL" x1="0" x2="1"><stop offset="0" stop-color="#3fc463"/><stop offset="1" stop-color="#1f9a40"/></linearGradient>
-  <linearGradient id="gFinR" x1="0" x2="1"><stop offset="0" stop-color="#1b8a39"/><stop offset="1" stop-color="#0f6b2a"/></linearGradient>
-  <linearGradient id="gBand" x1="0" x2="1"><stop offset="0" stop-color="#2a8fe0"/><stop offset=".6" stop-color="#0b6fb6"/><stop offset="1" stop-color="#074a80"/></linearGradient>
-  <radialGradient id="gGlass" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#bff3ff"/><stop offset=".45" stop-color="#2fa6e6"/><stop offset="1" stop-color="#0a3f86"/></radialGradient>
-  <linearGradient id="gRing" x1="0" x2="1"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#c77800"/></linearGradient>
-  <linearGradient id="gNoz" x1="0" x2="1"><stop offset="0" stop-color="#5d5566"/><stop offset=".5" stop-color="#3a3342"/><stop offset="1" stop-color="#1e1a24"/></linearGradient>
-  <linearGradient id="gFl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#f2421c" stop-opacity=".85"/><stop offset="1" stop-color="#e2047c" stop-opacity="0"/></linearGradient>
-  <linearGradient id="gFl2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset=".7" stop-color="#ffb213" stop-opacity=".9"/><stop offset="1" stop-color="#ffb213" stop-opacity="0"/></linearGradient>
-  <linearGradient id="gFl3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff3da" stop-opacity="0"/></linearGradient>
-  <linearGradient id="gBandBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24145a"/><stop offset="1" stop-color="#150a36"/></linearGradient>
-  <pattern id="pDots" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><circle cx="6.5" cy="6.5" r="2.4" fill="#e2047c"/></pattern>
-  <radialGradient id="gDotMask" cx="0" cy="1" r="1.1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-  <mask id="mDots" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#gDotMask)"/></mask>
-  <clipPath id="cPaper"><path d="${paperD}"/></clipPath>
-  <path id="ringPath" d="M0,-58 A58,58 0 1,1 -0.1,-58"/>
+  ${symbols}
+  <filter id="fGrain" ${U} color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  2 0 0 0 -1.05"/></filter>
+  <filter id="fGrainD" ${U} color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="12" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.2 0 0 0 -1.1"/></filter>
+  <filter id="fAura" ${U} color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="26" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".008" numOctaves="3" seed="9" result="t"/><feDisplacementMap in="b" in2="t" scale="120" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="fGlow" ${U}><feGaussianBlur stdDeviation="5" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="gAura"><stop offset="0" stop-color="#fff6d8"/><stop offset=".14" stop-color="#ffd2e6"/><stop offset=".32" stop-color="${C.mag}"/><stop offset=".58" stop-color="${C.orange}"/><stop offset=".8" stop-color="${C.lime}" stop-opacity=".55"/><stop offset="1" stop-color="${C.lime}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gVig" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+  <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mHero" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect x="0" y="92" width="${W}" height="1072" fill="url(#gFade)"/></mask>
   </defs>`;
 
-  /* ===== COLOUR WORLD (behind the notice) ===== */
-  const [nzx, nzy] = P(0, 170);                  // nozzle: the sun of the sunburst
-  let world = `<rect width="${W}" height="${H}" fill="${C.mari}"/>`;
-  const N = 48; let rays = '';
-  for (let i = 0; i < N; i += 2) {
-    const a0 = i / N * 2 * Math.PI, a1 = (i + 1) / N * 2 * Math.PI;
-    rays += `M${f1(nzx)},${f1(nzy)} L${f1(nzx + 2600 * Math.cos(a0))},${f1(nzy + 2600 * Math.sin(a0))} L${f1(nzx + 2600 * Math.cos(a1))},${f1(nzy + 2600 * Math.sin(a1))}Z `;
-  }
-  world += `<path d="${rays}" fill="${C.mari2}"/>`;
-  world += `<rect width="${W}" height="${H}" fill="url(#pDots)" mask="url(#mDots)" opacity=".5"/>`;
-  world += `<circle cx="${f1(nzx)}" cy="${f1(nzy)}" r="560" fill="url(#gGlow)"/>`;
+  let out = `<rect width="${W}" height="${H}" fill="${C.bg}"/>`;
 
-  // holi powder: clouds pushed out from under the torn paper and around the flame
-  const clouds = [
-    [70, 1066, 70, C.parrot], [240, 1040, 58, C.peacock], [420, 1018, 52, C.rani], [612, 992, 50, C.parrot], [800, 968, 56, C.peacock],
-    [1205, 1340, 120, C.rani], [1130, 1440, 96, C.verm], [1236, 1190, 90, C.peacock], [1010, 1260, 60, C.parrot], [1210, 1520, 90, C.plum],
-    [-10, 1540, 110, C.peacock], [40, 1400, 60, C.rani], [960, 900, 60, C.rani], [1170, 880, 70, C.parrot]
-  ];
-  let pw = '';
-  for (const [x, y, r, c] of clouds) for (let k = 0; k < 4; k++) pw += `<circle cx="${f1(x + R(-r, r) * .55)}" cy="${f1(y + R(-r, r) * .45)}" r="${f1(r * R(.55, .9))}" fill="${c}"/>`;
-  world += `<g filter="url(#fPowder)" opacity=".92">${pw}</g>`;
-  let specks = '';
-  for (const [x, y, r, c] of clouds) for (let k = 0; k < 70; k++) {
-    const a = R(0, 6.283), d = r * (0.7 + Math.abs(R(-1, 1) + R(-1, 1)) * 1.1);
-    specks += `<circle cx="${f1(x + Math.cos(a) * d)}" cy="${f1(y + Math.sin(a) * d * .8)}" r="${f1(R(1, 3.4))}" fill="${c}" opacity="${f1(R(.45, .95))}"/>`;
-  }
-  world += specks;
+  /* ===== top bar ===== */
+  out += T('CLASS 8-I', MX, 58, { size: 19, w: 700, ls: 2 });
+  out += T('BUILT_DIFFERENT.patch', W / 2, 58, { size: 19, fill: C.grey, anchor: 'middle', ls: 1 });
+  out += T('1986 → 2026', W - MX, 58, { size: 19, w: 700, anchor: 'end', ls: 2 });
+  out += `<path d="M${MX},78 H${W - MX}" stroke="${C.ink}" stroke-width="2"/>`;
 
-  /* ===== HEADLINE: BUILT (still stencilled) / DIFFERENT (every letter its own) ===== */
-  const diffFontAt = sz => `900 ${sz}px ${FD}`;
-  const dTarget = 860, dSize = Math.min(330, Math.floor(dTarget / meas('DIFFERENT', diffFontAt(100)) * 100));
-  const dFont = diffFontAt(dSize), dCap = capH(dFont);
-  const bSize = Math.round(dSize * .7), bFont = `900 ${bSize}px ${FS}`, bCap = capH(bFont);
-  const hx = 62, bBase = 1114 + bCap, dBase = bBase + 34 + dCap;
-  let head = `<text x="${hx}" y="${f1(bBase)}" font-family='${FS}' font-weight="900" font-size="${bSize}" fill="${C.ink}" filter="url(#fWorn)">BUILT</text>`;
-  const bW = meas('BUILT', bFont);
-  const dCols = [C.rani, C.peacock, C.parrot, C.verm, C.ivory, C.plum, C.teal, C.pink, C.cobalt];
-  let sh = '', fg = '', acc = '';
-  'DIFFERENT'.split('').forEach((ch, i) => {
-    const x = hx + meas(acc, dFont); acc += ch; const w = meas(ch, dFont);
-    const rot = f1(R(-5.5, 5.5)), dy = f1(R(-12, 12)), sc = f1(R(.95, 1.06) * 100) / 100;
-    const cx = f1(x + w / 2), cy = f1(dBase - dCap / 2 + dy);
-    const tf = `translate(${cx} ${cy}) rotate(${rot}) scale(${sc}) translate(${-cx} ${-cy})`;
-    sh += `<text x="${f1(x)}" y="${f1(dBase + dy)}" transform="translate(9 11) ${tf}">${ch}</text>`;
-    fg += `<text x="${f1(x)}" y="${f1(dBase + dy)}" transform="${tf}" fill="${dCols[i]}">${ch}</text>`;
-  });
-  head += `<g font-family='${FD}' font-weight="900" font-size="${dSize}" fill="${C.ink}">${sh}</g>`;
-  head += `<g font-family='${FD}' font-weight="900" font-size="${dSize}" stroke="${C.ink}" stroke-width="7" stroke-linejoin="round" paint-order="stroke">${fg}</g>`;
-  const dW = meas('DIFFERENT', dFont);
-
-  /* careers fly out of the rocket's light, beside BUILT */
-  const careers = [['ROCKSTAR', C.plum], ['CRICKETER', C.parrot], ['PAINTER', C.rani], ['FILMMAKER', C.peacock], ['CODER', C.teal], ['DANCER', C.verm], ['DOCTOR, BY CHOICE', C.cobalt]];
-  const tagFont = `800 27px ${FD}`;
-  const rows = [[0, 1], [2, 3, 4], [5, 6]], tagX0 = hx + bW + 46, rowTop = bBase - bCap - 10;
-  const slots = [];
-  rows.forEach((row, ri) => {
-    let x = tagX0 + [22, 0, 40][ri];
-    row.forEach(i => { slots[i] = [f1(x + R(-4, 4)), f1(rowTop + ri * 55 + R(-3, 3)), f1(R(-6, 6))]; x += meas(careers[i][0], tagFont) + 46 + 18; });
-  });
-  let tags = '';
-  careers.forEach(([t, c], i) => {
-    const [x, y, r] = slots[i], w = meas(t, tagFont) + 46, h = 44;
-    tags += `<g filter="url(#fDrop)"><g transform="translate(${x} ${y}) rotate(${r})">
-      <path d="M0,0 H${f1(w)} V${h} H0 Z" fill="${C.ivory}" stroke="${C.ink}" stroke-width="2.5"/>
-      <circle cx="15" cy="${h / 2}" r="5.5" fill="${C.mari2}" stroke="${C.ink}" stroke-width="2"/>
-      <path d="M27,5 V${h - 5}" stroke="${C.ink}" stroke-width="1.6" stroke-dasharray="3 3"/>
-      <text x="${f1(27 + (w - 27) / 2)}" y="${h / 2 + 10}" text-anchor="middle" font-family='${FD}' font-weight="800" font-size="27" fill="${c}">${t}</text></g></g>`;
-  });
-
-  /* ===== LETTER BAND ===== */
-  const bandY = 1562;
-  let band = `<rect x="0" y="${bandY}" width="${W}" height="${H - bandY}" fill="url(#gBandBg)"/>`;
-  // bunting
-  const bc = [C.rani, C.parrot, C.peacock, C.verm, C.ivory, C.plum, C.mari], sag = 22;
-  const by = x => bandY - 14 + sag * Math.sin(Math.PI * ((x % 620) / 620));
-  let bun = `<path d="M-10,${f1(by(0))} ` + Array.from({ length: 64 }, (_, i) => { const x = i * 20; return `L${x},${f1(by(x))}`; }).join(' ') + `" stroke="${C.ink}" stroke-width="2.5" fill="none"/>`;
-  for (let x = 14, i = 0; x < W; x += 46, i++) {
-    const y0 = by(x), y1 = by(x + 34);
-    bun += `<path d="M${x},${f1(y0)} L${x + 34},${f1(y1)} L${x + 17},${f1((y0 + y1) / 2 + 40)} Z" fill="${bc[i % bc.length]}" stroke="${C.ink}" stroke-width="2" stroke-linejoin="round"/>`;
-  }
-  band += bun;
-  const L1 = bandY + 80, LS = 44;
-  const noteFont = `400 31px ${FH}`;
-  band += `<text x="64" y="${L1}" font-family="${FH}" font-weight="700" font-size="40" fill="${C.mari}">Dear Mummy &amp; Papa,</text>`;
-  band += `<text x="64" y="${L1 + LS}" font-family="${FH}" font-size="31" fill="${C.ivory}">In 1986 a factory decided what every child would become.</text>`;
-  const pre = 'Then a parent pulled ', post = '. Thank you for pulling it for us.';
-  const preW = meas(pre, noteFont), stopX = 64 + preW + 2, stopW = 88;
-  band += `<text x="64" y="${L1 + 2 * LS}" font-family="${FH}" font-size="31" fill="${C.ivory}" style="white-space:pre">${pre}</text>`;
-  // STOP sign, octagon
-  const ocx = stopX + stopW / 2, ocy = L1 + 2 * LS - 10, orr = 27;
-  let oct = ''; for (let i = 0; i < 8; i++) { const a = (22.5 + i * 45) * Math.PI / 180; oct += (i ? 'L' : 'M') + f1(ocx + orr * 1.55 * Math.cos(a)) + ',' + f1(ocy + orr * Math.sin(a)); }
-  band += `<path d="${oct}Z" fill="${C.red}" stroke="${C.ivory}" stroke-width="2.5"/><text x="${f1(ocx)}" y="${f1(ocy + 9)}" text-anchor="middle" font-family='${FA}' font-size="25" fill="#fff">STOP</text>`;
-  band += `<text x="${f1(stopX + stopW + 3)}" y="${L1 + 2 * LS}" font-family="${FH}" font-size="31" fill="${C.ivory}" style="white-space:pre">${post}</text>`;
-  // signature
-  const sigW = meas('Class 8-I', `56px ${FM}`);
-  band += `<g filter="url(#fMark)">${mtext('with love,', 930, L1 + 2, 32, C.ivory, -5)}${mtext('Class 8-I', 916, L1 + 70, 56, C.mari, -6)}${heart(f1(916 + sigW + 22), L1 + 8, .9, C.pink, C.pink)}</g>`;
-
-  /* ===== THE NOTICE ===== */
-  let note = `<rect x="-20" y="-20" width="${W + 40}" height="${H}" fill="${C.paper}"/>`;
-  note += `<rect x="-20" y="-20" width="${W + 40}" height="${H}" filter="url(#fBlotch)" opacity=".36"/>`;
-  note += `<rect x="-20" y="-20" width="${W + 40}" height="${H}" fill="url(#gVig)"/>`;
-  // creases (it was folded in four), coffee ring, pin holes
-  note += `<path d="M622,-10 L616,1100" stroke="#f4f1e8" stroke-width="3" opacity=".55"/><path d="M626,-10 L620,1100" stroke="#5c574c" stroke-width="2" opacity=".35"/>`;
-  note += `<path d="M-10,448 L1250,436" stroke="#f4f1e8" stroke-width="3" opacity=".5"/><path d="M-10,452 L1250,440" stroke="#5c574c" stroke-width="2" opacity=".3"/>`;
-  note += `<circle cx="1046" cy="236" r="80" fill="url(#gCoffee)"/><circle cx="1054" cy="229" r="76" fill="url(#gCoffee)" opacity=".55"/>`;
-  note += `<circle cx="30" cy="30" r="6" fill="#4a453b" opacity=".7"/><circle cx="1210" cy="30" r="6" fill="#4a453b" opacity=".7"/>`;
-
-  // --- typewritten text ---
-  let type = '', marks = '', stamps = '';
-  const hdr = tLine([{ t: 'NOTICE TO ALL CHILDREN' }], 64, 64, 30);
-  type += hdr.out;
-  const yr = tLine([{ t: 'YEAR: ' }, { t: '1986', id: 'y' }], 0, 64, 30);
-  const yrX = W - 64 - 150 - yr.end;
-  type += tLine([{ t: 'YEAR: ' }, { t: '1986', id: 'y' }], yrX, 64, 30).out;
-  const yb = { x0: yrX + yr.box.y.x0, x1: yrX + yr.box.y.x1 };
-  marks += strike(yb.x0, yb.x1, 54, M.pink, 5) + mtext('2026', yb.x1 + 22, 70, 46, M.pink, -5);
-  type += `<path d="M64,86 H${W - 64} M64,93 H${W - 64}" stroke="${C.ink}" stroke-width="2.2"/>`;
-
-  // big stencil: ASSEMBLY LINE
-  const sTarget = 1070, sSize = Math.floor(sTarget / meas('ASSEMBLY LINE', `900 100px ${FS}`) * 100);
-  const sFont = `900 ${sSize}px ${FS}`, sCap = capH(sFont), sBase = 186 + sCap;
-  const lineX0 = 64 + meas('ASSEMBLY ', sFont), lineX1 = 64 + meas('ASSEMBLY LINE', sFont);
-  let sten = `<text x="64" y="${sBase}" font-family='${FS}' font-weight="900" font-size="${sSize}" fill="${C.ink}">ASSEMBLY LINE</text>`;
-  marks += strike(lineX0, lineX1, sBase - sCap * .52, M.pink, 16) + strike(lineX0 + 10, lineX1 - 6, sBase - sCap * .43, M.pink, 10);
-  marks += mtext('CLASS 8-I', (lineX0 + lineX1) / 2 + 6, 172, 70, M.pink, -4, 'middle');
-
-  // subtitle
-  const subY = sBase + 62;
-  const sub = tLine([{ t: 'Est. 1986.  Every child is ' }, { t: 'BUILT TO ORDER', id: 'bto' }, { t: '.' }], 64, subY, 35);
-  type += sub.out;
-  const toX0 = sub.box.bto.x0 + meas('BUILT ', `35px ${FT}`);
-  marks += strike(toX0, sub.box.bto.x1, subY - 12, M.orange, 5);
-  const dfX = sub.end + 26;
-  marks += mtext('DIFFERENT!', dfX, subY + 4, 46, M.orange, -4);
-  // round QC stamp
-  const qx = 1100, qy = subY + 262;
-  marks += strike(qx - 34, qx + 30, qy + 5, M.teal, 6) + mtext('UNIQUE!', qx - 6, qy + 112, 44, M.teal, -7, 'middle');
-  marks += `<path d="M${qx + 24},${qy + 30} C${qx + 40},${qy + 50} ${qx + 30},${qy + 62} ${qx + 22},${qy + 70}" stroke="${M.teal}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
-  stamps += `<g transform="translate(${qx} ${qy}) rotate(-14)" fill="none" stroke="${C.red}">
-    <circle r="72" stroke-width="5"/><circle r="47" stroke-width="2.5"/>
-    <text font-family='${FA}' font-size="14.5" fill="${C.red}" stroke="none" letter-spacing="1.6"><textPath href="#ringPath">QUALITY CONTROL ★ ASSEMBLY LINE ★ 1986 ★</textPath></text>
-    <text y="9" text-anchor="middle" font-family='${FA}' font-size="27" fill="${C.red}" stroke="none">SAME</text></g>`;
-
-  // --- the rules ---
-  const rs = 37, rx = 138, rowY = [0, 1, 2, 3, 4].map(i => subY + 112 + i * 100);
-  const num = (n, y) => `<g transform="translate(64 ${y - 40})"><rect width="50" height="50" rx="4" fill="none" stroke="${C.red}" stroke-width="5"/><text x="25" y="38" text-anchor="middle" font-family='${FA}' font-size="32" fill="${C.red}">${n}</text></g>`;
-  rowY.forEach((y, i) => { stamps += num(i + 1, y); type += `<path d="M${rx},${y + 14} H${W - 64}" stroke="${C.ink}" stroke-width="1.2" stroke-dasharray="2 6" opacity=".55"/>`; });
-
-  // rule 1: tick-box form, factory stamps for the two options, the kids add a third
-  {
-    const y = rowY[0];
-    const a = tLine([{ t: 'Choose ONE:' }], rx, y, rs); type += a.out;
-    let x = a.end + 26;
-    const box = (bx, by) => `<rect x="${f1(bx)}" y="${f1(by - 30)}" width="32" height="32" fill="none" stroke="${C.ink}" stroke-width="3"/>`;
-    const opt = t => { const w = meas(t, `27px ${FA}`) + 26; type += box(x, y); stamps += `<g transform="rotate(${f1(R(-4, 4))} ${f1(x + 46 + w / 2)} ${y - 14})"><rect x="${f1(x + 46)}" y="${y - 40}" width="${f1(w)}" height="50" fill="none" stroke="${C.red}" stroke-width="4"/><rect x="${f1(x + 51)}" y="${y - 35}" width="${f1(w - 10)}" height="40" fill="none" stroke="${C.red}" stroke-width="1.6"/><text x="${f1(x + 46 + w / 2)}" y="${y - 4}" text-anchor="middle" font-family='${FA}' font-size="27" fill="${C.red}">${t}</text></g>`; x += 46 + w + 30; };
-    opt('DOCTOR'); opt('ENGINEER');
-    // kid's box + tick + ANYTHING!
-    marks += `<path d="M${f1(x)},${y - 32} L${f1(x + 36)},${y - 34} L${f1(x + 35)},${y + 3} L${f1(x + 1)},${y + 2} Z" stroke="${M.green}" stroke-width="5" fill="none" stroke-linejoin="round"/>`;
-    marks += `<path d="M${f1(x + 5)},${y - 16} L${f1(x + 16)},${y - 2} L${f1(x + 44)},${y - 52}" stroke="${M.green}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
-    marks += mtext('ANYTHING!', x + 50, y + 4, 48, M.green, -3);
-    marks += star(x + 50 + meas('ANYTHING!', `48px ${FM}`) + 6, y - 58, 15, M.green, 8);
-  }
-  // rule 2: TIMEPASS -> PASSION
-  {
-    const y = rowY[1];
-    const a = tLine([{ t: 'Art, music, sport = ' }, { t: 'TIME', id: 'time' }, { t: 'PASS', id: 'pass' }, { t: '.' }], rx, y, rs); type += a.out;
-    marks += strike(a.box.time.x0 - 2, a.box.time.x1 + 2, y - 12, M.blue, 5);
-    marks += caret(a.box.pass.x1 + 3, y + 8, M.blue) + mtext('ION', a.box.pass.x1 + 3, y - 34, 44, M.blue, -4, 'middle');
-    marks += mtext('= PASSION', a.end + 34, y + 2, 44, M.blue, -2);
-    marks += `<path d="M${f1(a.end + 40)},${y + 14} C${f1(a.end + 120)},${y + 24} ${f1(a.end + 220)},${y + 20} ${f1(a.end + 262)},${y + 10}" stroke="${M.blue}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
-  }
-  // rule 3: GIRLS -> KITCHEN -> ANYWHERE
-  {
-    const y = rowY[2];
-    const a = tLine([{ t: 'GIRLS' }, { t: '       ', gap: 1, id: 'arr' }, { t: 'KITCHEN', id: 'k' }, { t: '.' }], rx, y, rs); type += a.out;
-    const ar = a.box.arr; type += `<path d="M${f1(ar.x0 + 18)},${y - 12} H${f1(ar.x1 - 22)} M${f1(ar.x1 - 38)},${y - 24} L${f1(ar.x1 - 20)},${y - 12} L${f1(ar.x1 - 38)},${y}" stroke="${C.ink}" stroke-width="4" fill="none"/>`;
-    marks += strike(a.box.k.x0, a.box.k.x1, y - 12, M.purple, 5);
-    marks += mtext('ANYWHERE!', a.box.k.x0 - 6, y - 40, 44, M.purple, -4);
-    // rocket doodle
-    const dx = a.box.k.x0 + meas('ANYWHERE!', `44px ${FM}`) + 34, dy = y - 66;
-    marks += `<g transform="translate(${f1(dx)} ${dy}) rotate(38)" stroke="${M.purple}" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0,-26 C10,-16 11,6 8,18 H-8 C-11,6 -10,-16 0,-26 Z"/><circle cx="0" cy="-5" r="4"/><path d="M-8,10 L-16,22 L-8,20 M8,10 L16,22 L8,20 M-4,24 L0,36 L4,24"/></g>`;
-  }
-  // rule 4: BOYS DON'T CRY -> BOYS CRY TOO
-  {
-    const y = rowY[3];
-    const a = tLine([{ t: 'BOYS ' }, { t: "DON'T", id: 'dont' }, { t: ' CRY', id: 'cry' }, { t: '.' }], rx, y, rs); type += a.out;
-    marks += strike(a.box.dont.x0, a.box.dont.x1, y - 12, M.green, 5);
-    marks += caret(a.box.cry.x1 + 6, y + 8, M.green) + mtext('TOO!', a.box.cry.x1 + 6, y - 34, 44, M.green, -4, 'middle');
-    marks += heart(a.box.cry.x1 + 112, y - 44, .8, M.green);
-    marks += `<path transform="translate(${f1(a.box.cry.x1 + 160)} ${y - 26}) rotate(-8)" d="M0,-16 C5,-6 10,0 10,6 A10,10 0 0 1 -10,6 C-10,0 -5,-6 0,-16 Z" fill="none" stroke="${M.blue}" stroke-width="4.5" stroke-linejoin="round"/>`;
-  }
-  // rule 5: LOG KYA KAHENGE? -> WAAH!
-  {
-    const y = rowY[4];
-    const a = tLine([{ t: 'Always ask: ' }, { t: 'LOG KYA KAHENGE?', id: 'log' }], rx, y, rs); type += a.out;
-    marks += strike(a.box.log.x0, a.box.log.x1, y - 12, M.pink, 5);
-    const wx = a.box.log.x1 + 34, ww = meas('WAAH!', `60px ${FM}`);
-    marks += mtext('WAAH!', wx, y + 8, 60, M.pink, -6);
-    const cx0 = wx + ww / 2, cy0 = y - 22, ex = ww / 2 + 16, ey = 46;
-    for (let k = 0; k < 7; k++) {
-      const ang = (-165 + k * 25) * Math.PI / 180, c = Math.cos(ang), sn = Math.sin(ang);
-      marks += `<path d="M${f1(cx0 + c * ex)},${f1(cy0 + sn * ey)} L${f1(cx0 + c * (ex + 22))},${f1(cy0 + sn * (ey + 20))}" stroke="${M.pink}" stroke-width="5" stroke-linecap="round"/>`;
+  /* ===== hero: the crowd ===== */
+  const cols = 12, rows = 10, gx0 = 34, gy0 = 108, cw = (W - 2 * gx0) / cols, ch = 102;
+  const MC = 6, MR = 7, AX = gx0 + (MC + .5) * cw, AY = gy0 + MR * ch + 40, AR_ = 300;           // aura centre on the main character's cell
+  let hero = `<g filter="url(#fAura)"><ellipse cx="${f1(AX)}" cy="${f1(AY)}" rx="${AR_ * 1.5}" ry="${AR_ * 1.05}" fill="url(#gAura)"/><circle cx="${f1(AX + 150)}" cy="${f1(AY + 120)}" r="170" fill="${C.mag}" opacity=".55"/><circle cx="${f1(AX - 210)}" cy="${f1(AY + 60)}" r="150" fill="${C.orange}" opacity=".5"/><circle cx="${f1(AX + 40)}" cy="${f1(AY - 230)}" r="120" fill="${C.lime}" opacity=".35"/></g>`;
+  hero += `<circle cx="${f1(AX)}" cy="${f1(AY)}" r="150" fill="#fffdf2" opacity=".55" filter="url(#fAura)"/>`;
+  let figs = '', glitch = '', labs = '', litLabs = '';
+  const sc = .74;
+  let li = 0; const shown = new Set();
+  const order = LIT.slice().sort(() => rnd() - .5);
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const x = gx0 + (c + .5) * cw, y = gy0 + r * ch + 50;
+    const dx = (x - AX) / 1.45, dy = (y - AY) / 1.02, t = 1 - Math.hypot(dx, dy) / AR_;
+    if ((r === MR || r === MR - 1) && c === MC) continue;      // the main character, and headroom for the sticker
+    if (t > .3) {
+      const k = order[li++ % order.length], p = POSES[k];
+      const jx = R(-5, 5), jy = (p.dy || 0) + R(-3, 3);
+      figs += `<use href="#p-${k}" transform="translate(${f1(x + jx)} ${f1(y + jy)}) scale(${sc})" color="#0c0b0b"/>`;
+      if (p.lab && t > .32 && !shown.has(p.lab) && shown.add(p.lab)) litLabs += T(p.lab, x, y + 52, { size: 11, w: 800, fill: '#0c0b0b', anchor: 'middle', ls: .5 });
+    } else if (t > .14) {
+      const o = 3.5 * (t - .1) / .2;
+      glitch += `<use href="#p-npc" transform="translate(${f1(x - o)} ${f1(y)}) scale(${sc})" color="${C.mag}" opacity=".85"/><use href="#p-npc" transform="translate(${f1(x + o)} ${f1(y + 1)}) scale(${sc})" color="${C.cyan}" opacity=".7"/>`;
+      figs += `<use href="#p-npc" transform="translate(${f1(x)} ${f1(y)}) scale(${sc})" color="${C.npcHi}"/>`;
+      labs += T((r + c) % 2 ? 'ENGINEER' : 'DOCTOR', x, y + 52, { size: 10.5, fill: C.lab, anchor: 'middle', ls: .8 });
+    } else {
+      figs += `<use href="#p-npc" transform="translate(${f1(x)} ${f1(y)}) scale(${sc})" color="${C.npc}"/>`;
+      labs += T((r + c) % 2 ? 'ENGINEER' : 'DOCTOR', x, y + 52, { size: 10.5, fill: C.lab, anchor: 'middle', ls: .8 });
     }
   }
+  // the main character: bigger, arms up, dead centre of the aura
+  const mx = gx0 + (MC + .5) * cw, my = gy0 + MR * ch + 46;
+  figs += `<use href="#p-up" transform="translate(${f1(mx)} ${f1(my)}) scale(1.12)" color="#0c0b0b"/>`;
+  hero += `<g style="mix-blend-mode:screen">${glitch}</g>` + figs + labs + litLabs;
+  // +1000 aura sticker
+  hero += `<g transform="translate(${f1(mx - 75)} ${f1(my - 132)}) rotate(-6 75 20)"><rect x="0" y="0" width="150" height="40" rx="20" fill="#0c0b0b"/><text x="75" y="27" text-anchor="middle" font-family='${MO}' font-size="19" font-weight="800" fill="${C.lime}">+1000 AURA</text></g>`;
+  out += `<g mask="url(#mHero)">${hero}</g>`;
 
-  note += `<g font-family='${FT}' fill="${C.ink}" filter="url(#fType)" opacity=".93">${type}</g>`;
-  note += `<g filter="url(#fWorn)" opacity=".94">${sten}</g>`;
-  note += `<g filter="url(#fStamp)" opacity=".86" style="mix-blend-mode:multiply">${stamps}</g>`;
-  note += `<rect x="-20" y="-20" width="${W + 40}" height="${H}" filter="url(#fGrain)" opacity=".32"/>`;
-  note += `<rect x="-20" y="-20" width="${W + 40}" height="${H}" filter="url(#fLight)" opacity=".35"/>`;
-  note += `<g filter="url(#fMark)" opacity=".95">${marks}</g>`;
+  /* ===== title ===== */
+  const fit = (t, st) => Math.floor((W - 2 * MX + 8) / mw(t, AR, 100, 900, st) * 100);
+  const s1 = fit('BUILT', 125), s2 = fit('DIFFERENT', 62), c1 = capOf(AR, s1, 900, 125), c2 = capOf(AR, s2, 900, 62);
+  const b1 = 104 + c1.h, b2 = b1 + 16 + c2.h;
+  const line = (t, y, size, st, fill) => `<text x="${MX - 4}" y="${f1(y)}" font-family="${AR}" font-weight="900" font-size="${size}" fill="${fill}" style="font-stretch:${st}%">${t}</text>`;
+  const ttl = (dx, fill, extra = '') => `<g transform="translate(${dx} 0)"${extra}>${line('BUILT', b1, s1, 125, fill)}${line('DIFFERENT', b2, s2, 62, fill)}</g>`;
+  out += `<g style="mix-blend-mode:screen">${ttl(-5, C.mag, ' opacity=".9"')}${ttl(5, C.cyan, ' opacity=".75"')}</g>` + ttl(0, C.ink);
+  // spec strip under the title: the old build, struck out
+  const sy = b2 + 22;
+  out += `<rect x="0" y="${f1(sy)}" width="${W}" height="54" fill="${C.bg}" opacity=".88"/>`;
+  const a1 = 'BUILT TO ORDER', a1w = mw(a1, MO, 24, 800);
+  out += T(a1, MX, sy + 36, { size: 24, w: 800, fill: C.grey });
+  out += `<path d="M${MX - 4},${f1(sy + 27)} H${f1(MX + a1w + 4)}" stroke="${C.mag}" stroke-width="5" stroke-linecap="round"/>`;
+  out += T('factory default since 1986', MX + a1w + 26, sy + 36, { size: 20, fill: C.grey });
+  out += T('status: discontinued', W - MX, sy + 36, { size: 20, w: 800, fill: C.lime, anchor: 'end' });
 
-  const notice = `<path d="${fibD}" fill="#000" opacity=".5" filter="url(#fShadow)" transform="translate(2 9)"/>
-    <path d="${fibD}" fill="#f3efe4" filter="url(#fFiber)"/>
-    <g clip-path="url(#cPaper)">${note}</g>`;
+  // legend + digicam date stamp along the bottom of the crowd
+  const ly = 1146;
+  out += `<rect x="${MX - 10}" y="${ly - 30}" width="452" height="44" fill="${C.bg}" opacity=".8"/>`;
+  out += `<use href="#p-npc" transform="translate(${MX + 8} ${ly - 4}) scale(.3)" color="#6a6a73"/>` + T('NPC: factory setting', MX + 26, ly, { size: 17, fill: C.grey });
+  out += `<use href="#p-up" transform="translate(${MX + 268} ${ly - 4}) scale(.3)" color="${C.lime}"/>` + T('built different', MX + 288, ly, { size: 17, w: 700, fill: C.lime });
+  out += `<g filter="url(#fGlow)">${T("'86 → '26", W - MX, ly, { size: 30, w: 700, fill: C.orange, anchor: 'end', ls: 2 })}</g>`;
 
-  /* ===== ROCKET ===== */
-  const rt = `transform="translate(${ROCK.x} ${ROCK.y}) rotate(${ROCK.a})"`;
-  const r = `<g ${rt}>
-    <g opacity=".95">
-      <path d="M-50,166 C-74,250 -40,360 0,560 C40,360 74,250 50,166 Z" fill="url(#gFl1)"/>
-      <path d="M-58,170 C-96,220 -92,290 -70,330 C-72,280 -60,230 -40,190 Z" fill="${C.rani}" opacity=".75"/>
-      <path d="M58,170 C96,220 92,290 70,330 C72,280 60,230 40,190 Z" fill="${C.verm}" opacity=".75"/>
-      <path d="M-34,166 C-48,230 -24,300 0,420 C24,300 48,230 34,166 Z" fill="url(#gFl2)"/>
-      <path d="M-18,166 C-26,210 -12,250 0,300 C12,250 26,210 18,166 Z" fill="url(#gFl3)"/>
-    </g></g>
-    <g filter="url(#fDropDark)"><g ${rt}>
-      <path d="M-56,40 C-92,62 -114,112 -112,176 C-92,156 -72,150 -46,142 Z" fill="url(#gFinL)" stroke="${C.ink}" stroke-width="3.5" stroke-linejoin="round"/>
-      <path d="M56,40 C92,62 114,112 112,176 C92,156 72,150 46,142 Z" fill="url(#gFinR)" stroke="${C.ink}" stroke-width="3.5" stroke-linejoin="round"/>
-      <path d="M-40,140 L40,140 L48,170 L-48,170 Z" fill="url(#gNoz)" stroke="${C.ink}" stroke-width="3.5" stroke-linejoin="round"/>
-      <path d="M0,-186 C40,-156 66,-92 68,-20 C69,40 62,100 50,142 L-50,142 C-62,100 -69,40 -68,-20 C-66,-92 -40,-156 0,-186 Z" fill="url(#gBody)" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>
-      <clipPath id="cBody"><path d="M0,-186 C40,-156 66,-92 68,-20 C69,40 62,100 50,142 L-50,142 C-62,100 -69,40 -68,-20 C-66,-92 -40,-156 0,-186 Z"/></clipPath>
-      <g clip-path="url(#cBody)">
-        <rect x="-80" y="-200" width="160" height="96" fill="url(#gNose)"/>
-        <path d="M-80,-104 H80" stroke="${C.ink}" stroke-width="3.5"/>
-        <rect x="-80" y="-102" width="160" height="10" fill="${C.mari}"/>
-        <rect x="-80" y="62" width="160" height="26" fill="url(#gBand)"/>
-        <path d="M-80,62 H80 M-80,88 H80" stroke="${C.ink}" stroke-width="3"/>
-        <path d="M-40,-170 C-60,-110 -64,-20 -54,90" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".55"/>
-        <text x="0" y="40" text-anchor="middle" font-family='${FD}' font-weight="900" font-size="30" fill="${C.ink}" opacity=".85">8-I</text>
-      </g>
-      <circle cx="0" cy="-30" r="35" fill="url(#gRing)" stroke="${C.ink}" stroke-width="3.5"/>
-      <circle cx="0" cy="-30" r="24" fill="url(#gGlass)"/>
-      <clipPath id="cPort"><circle cx="0" cy="-30" r="24"/></clipPath>
-      <g clip-path="url(#cPort)">
-        <path d="M-17,-2 C-15,-16 15,-16 17,-2 Z" fill="${C.rani}"/>
-        <circle cx="1" cy="-29" r="12.5" fill="#8a5636"/>
-        <path d="M-12,-31 C-13,-44 12,-46 14,-31 C9,-38 -4,-40 -12,-31 Z" fill="#1d1410"/>
-        <circle cx="14" cy="-41" r="6" fill="#1d1410"/><circle cx="16" cy="-46" r="3.2" fill="${C.mari}"/>
-        <circle cx="-3.5" cy="-29" r="1.8" fill="#1d1410"/><circle cx="6" cy="-29" r="1.8" fill="#1d1410"/>
-        <path d="M-4,-23 Q1,-18.5 6,-23" stroke="#1d1410" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <circle cx="-7" cy="-25" r="2.2" fill="#e8607a" opacity=".6"/><circle cx="10" cy="-25" r="2.2" fill="#e8607a" opacity=".6"/>
-        <path d="M-24,-54 L24,-6" stroke="#fff" stroke-width="10" opacity=".22"/>
-      </g>
-      <circle cx="0" cy="-30" r="24" fill="none" stroke="${C.ink}" stroke-width="3"/>
-      <path d="M-14,-41 A16,16 0 0 1 0,-49" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9"/>
-      ${Array.from({ length: 8 }, (_, i) => { const a = i * Math.PI / 4; return `<circle cx="${f1(29.5 * Math.cos(a))}" cy="${f1(-30 + 29.5 * Math.sin(a))}" r="2.2" fill="${C.ink}" opacity=".7"/>`; }).join('')}
-      <path d="M-9,70 L9,70 L11,182 C5,190 -5,190 -11,182 Z" fill="url(#gBand)" stroke="${C.ink}" stroke-width="3.5" stroke-linejoin="round"/>
-    </g>
-  </g>`;
-  // speed lines along the rocket's path
-  let speed = '';
-  [[-96, -60, 300], [92, -40, 280], [-130, 60, 220], [128, 80, 210], [-70, 200, 160]].forEach(([lx, ly, len]) => {
-    const [x0, y0] = P(lx, ly), [x1, y1] = P(lx, ly + len);
-    speed += `<path d="M${f1(x0)},${f1(y0)} L${f1(x1)},${f1(y1)}" stroke="${C.ivory}" stroke-width="5" stroke-linecap="round" opacity=".85"/>`;
-  });
-  // paper shreds torn off by the nose
-  let shreds = '';
-  [[936, 986, 22, 18], [1196, 906, 18, 40], [1214, 1010, 14, -30], [905, 1050, 12, 60], [1178, 820, 11, 12], [962, 900, 10, -50], [870, 1000, 9, 75], [1222, 1090, 10, 20]].forEach(([x, y, sz, rot]) => {
-    let d = ''; const n = 11;
-    for (let i = 0; i < n; i++) { const a = i / n * 6.283, rr = sz * (i % 2 ? R(.45, .7) : R(.85, 1.15)); d += (i ? 'L' : 'M') + f1(rr * Math.cos(a)) + ',' + f1(rr * .72 * Math.sin(a)); }
-    shreds += `<g filter="url(#fDrop)"><g transform="translate(${x} ${y}) rotate(${rot})"><path d="${d}Z" fill="#f3efe4" transform="scale(1.14)"/><path d="${d}Z" fill="${C.paper}"/><path d="M${f1(-sz * .5)},${f1(-sz * .1)} H${f1(sz * .4)}" stroke="${C.ink}" stroke-width="1.6" opacity=".5"/></g></g>`;
+  /* ===== patch notes ===== */
+  const py = 1176;
+  out += `<path d="M${MX},${py} H${W - MX}" stroke="${C.ink}" stroke-width="2"/>`;
+  out += T('PATCH NOTES', MX, py + 54, { fam: AR, size: 46, w: 900, st: 125 });
+  out += T('v1986 → v2026', W - MX, py + 30, { size: 19, fill: C.grey, anchor: 'end' });
+  // install bar
+  const segN = 34, segW = 9, segG = 3, barX = W - MX - segN * (segW + segG) + segG, barY = py + 38;
+  for (let i = 0; i < segN; i++) out += `<rect x="${barX + i * (segW + segG)}" y="${barY}" width="${segW}" height="16" fill="${C.lime}"/>`;
+  out += T('100%', barX - 12, barY + 15, { size: 19, w: 800, fill: C.lime, anchor: 'end' });
+
+  const notes = [
+    ['REMOVED', C.mag, 'Choose one: Doctor / Engineer', 'Anything. (Doctor = by choice)'],
+    ['RENAMED', C.lime, 'Timepass: art, music, sport', 'Passion'],
+    ['FIXED', C.cyan, 'Girls → Kitchen', 'Girls → Anywhere'],
+    ['FIXED', C.cyan, "Boys don't cry", 'Boys cry too'],
+    ['DEPRECATED', C.orange, '"Log kya kahenge?"', '"WAAH!"'],
+    ['UPDATED', C.ink, 'Assembly line', 'Class 8-I assembly']
+  ];
+  const rowY0 = py + 102, rp = 44, oldX = MX + 166, arrX = 652, newX = 690, ns = 23;
+  notes.forEach(([tag, col, oldT, newT], i) => {
+    const y = rowY0 + i * rp;
+    out += `<rect x="${MX}" y="${y - 23}" width="146" height="30" rx="4" fill="${col}"/>` + T(tag, MX + 73, y - 3, { size: 15, w: 800, fill: C.bg, anchor: 'middle', ls: 1 });
+    const w = mw(oldT, MO, ns, 400);
+    out += T(oldT, oldX, y, { size: ns, fill: C.grey });
+    out += `<path d="M${oldX - 3},${y - 8} H${f1(oldX + w + 3)}" stroke="${col === C.ink ? C.grey : col}" stroke-width="3"/>`;
+    out += T('→', arrX, y, { size: ns, fill: C.grey });
+    out += T(newT, newX, y, { size: ns, w: 700, fill: C.ink });
+    if (i < notes.length - 1) out += `<path d="M${MX},${y + 17} H${W - MX}" stroke="#26262b" stroke-width="1"/>`;
   });
 
-  /* ===== whole-poster grain ===== */
-  const grain = `<rect width="${W}" height="${H}" filter="url(#fGrain)" opacity=".09" style="mix-blend-mode:multiply"/>`;
+  /* ===== sign-off: a note to parents + 1/1 barcode ===== */
+  const fy = 1524;
+  out += `<path d="M${MX},${fy} H${W - MX}" stroke="${C.ink}" stroke-width="2"/>`;
+  const nx = MX, n1 = fy + 52, nl = 38, nsz = 25;
+  out += T('mom, dad —', nx, n1, { size: nsz, w: 800 });
+  out += T('you grew up on the assembly line.', nx, n1 + nl, { size: nsz });
+  const pre = 'then you hit ', preW = mw(pre, MO, nsz);
+  out += T(pre, nx, n1 + 2 * nl, { size: nsz });
+  const kx = nx + preW + 2, kw = 92;
+  out += `<rect x="${f1(kx)}" y="${n1 + 2 * nl - 26}" width="${kw}" height="34" rx="6" fill="${C.red}"/><rect x="${f1(kx)}" y="${n1 + 2 * nl + 4}" width="${kw}" height="5" rx="2" fill="#8f1c16"/>`;
+  out += T('STOP', kx + kw / 2, n1 + 2 * nl - 1, { size: 21, w: 800, fill: '#fff', anchor: 'middle', ls: 2 });
+  out += T(" so we wouldn't.", kx + kw + 2, n1 + 2 * nl, { size: nsz });
+  out += T('thank you. — class 8-I', nx, n1 + 3 * nl, { size: nsz, w: 800, fill: C.lime });
 
-  return defs + world + head + `<g>${tags}</g>` + band + notice + speed + r + shreds + grain;
+  // barcode: GS1 India prefix 890, then the class and the year
+  const bx = 742, bY = fy + 30, bH = 84, bWd = 300;
+  let bars = ''; const pat = [];
+  const guard = i => i < 3 || (i > 45 && i < 50) || i > 91;
+  for (let i = 0; i < 95; i++) pat.push(guard(i) ? (i % 2 ? 0 : 1) : (rnd() > .5 ? 1 : 0));
+  const u = bWd / 95;
+  pat.forEach((b, i) => { if (b) bars += `<rect x="${f1(bx + i * u)}" y="${bY}" width="${f1(u + .2)}" height="${guard(i) ? bH + 10 : bH}"/>`; });
+  out += `<rect x="${bx - 14}" y="${bY - 14}" width="${bWd + 28}" height="${bH + 64}" rx="6" fill="${C.ink}"/><g fill="${C.bg}">${bars}</g>`;
+  out += T('8 902026 080011', bx + bWd / 2, bY + bH + 34, { size: 19, w: 700, fill: C.bg, anchor: 'middle', ls: 3 });
+  out += T('1/1', W - MX, fy + 108, { fam: AR, size: 120, w: 900, st: 62, fill: C.lime, anchor: 'end' });
+  out += T('every unit:', W - MX, fy + 144, { size: 17, fill: C.grey, anchor: 'end' });
+  out += T('one of one.', W - MX, fy + 166, { size: 17, w: 700, anchor: 'end' });
+  out += T('*doctor: still available, by choice.', bx - 14, H - 28, { size: 15, fill: C.grey });
+
+  /* ===== film grain over everything ===== */
+  out += `<rect width="${W}" height="${H}" fill="url(#gVig)"/>`;
+  out += `<rect width="${W}" height="${H}" filter="url(#fGrain)" opacity=".1"/>`;
+  out += `<rect width="${W}" height="${H}" filter="url(#fGrainD)" opacity=".22"/>`;
+  return defs + out;
 }
 
-const fonts = [`900 40px ${FS}`, `900 40px ${FD}`, `800 40px ${FD}`, `40px ${FT}`, `40px ${FM}`, `400 40px ${FH}`, `700 40px ${FH}`, `40px ${FA}`];
-Promise.all(fonts.map(f => document.fonts.load(f))).then(() => {
-  document.getElementById('poster').innerHTML = build();
+Promise.all([`900 extra-condensed 100px ${AR}`, `400 100px ${MO}`, `700 100px ${MO}`, `800 100px ${MO}`].map(f => document.fonts.load(f))).then(() => {
+  document.getElementById('poster').innerHTML = build().replace(/stroke="BG"/g, `stroke="${C.bg}"`);
   requestAnimationFrame(() => requestAnimationFrame(() => document.body.dataset.ready = '1'));
 });
 if (new URLSearchParams(location.search).has('print')) document.body.classList.add('print');
