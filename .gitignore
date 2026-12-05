@@ -24,3 +24,6 @@ thought-of-the-day/video/.chunks/
 
 # Parent notice posters: full-size PNG renders (211 MB) are rebuilt by `node tools/render.mjs --full`; final/ holds the JPEGs and PDF.
 parent-notice-posters/renders/
+# Lossless PDFs (about 210 MB) and their zip (418 MB) are rebuilt by `python3 tools/full_quality_pdfs.py`.
+parent-notice-posters/full-quality/
+parent-notice-posters/*.zip

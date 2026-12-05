@@ -10,6 +10,7 @@ They are notices, not invitations: no "join us", "you're invited", RSVP or "welc
 | `final/Class-8I-Assembly-Parent-Notice-Posters.pdf` | All 22 posters, one per A4 page, ready to print or send |
 | `final/NN-name.jpg` | Each poster on its own: 2480 × 3508 px, A4 at 300 dpi |
 | `final/00-overview.jpg` | All 22 side by side |
+| `Class-8I-Assembly-Posters-PDF-full-quality.zip` | Lossless PDFs: each poster as its own A4 PDF plus all 22 in one, pixel-identical to the 300 dpi renders (418 MB; not committed, rebuilt by `python3 tools/full_quality_pdfs.py`) |
 
 Every poster carries the same facts:
 Class 8-I · Class Assembly · **Changing Stereotypes: Old and New** · Friday, 11 Dec 2026 (11/12/26) · 9:05 – 9:25 AM · MP Hall, HXLS ·
@@ -34,5 +35,6 @@ Presented by Class 8-I · the central theme and all five key messages.
 - `src/NN-*.html` lays the type over it (Google Fonts), 1240 × 1754 CSS px.
 - `node tools/render.mjs [NN …] [--full]` screenshots `#poster` with Playwright: `review/` (0.6×) and, with `--full`, `renders/` (2×, not committed).
 - `python3 tools/finalize.py` turns the renders into `final/` (JPEGs, the PDF, the overview).
+- `python3 tools/full_quality_pdfs.py` (needs `pip install img2pdf`) builds the lossless PDFs and the zip.
 
 See `PLAN.md` for the brief and the fact list.
