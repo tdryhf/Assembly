@@ -1,7 +1,7 @@
 """Full-quality PDFs, losslessly built from the 2x renders (no JPEG step):
   full-quality/NN-Direction.pdf            one A4 page per poster, 2480 x 3508 PNG embedded as-is (300 dpi)
   full-quality/00-All-22-posters.pdf       all 22 in one file
-  Class-8I-Assembly-Posters-PDF-full-quality.zip   the folder above, zipped
+  Class-8I-Assembly-Posters-PDF-full-quality-part1-separate.zip / -part2-all-in-one.zip   the folder above, zipped in two
 Run after:  node tools/render.mjs --full
 """
 import glob, os, zipfile
@@ -28,8 +28,12 @@ for k, p in enumerate(pngs):
 with open(os.path.join(OUT, '00-All-22-posters.pdf'), 'wb') as f:
     f.write(img2pdf.convert(pngs, layout_fun=a4, title='Class 8-I Assembly - parent notice posters (all 22)', **meta))
 files.insert(0, '00-All-22-posters.pdf')
-z = os.path.join(ROOT, 'Class-8I-Assembly-Posters-PDF-full-quality.zip')
-with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as zf:   # PDF streams are already compressed
-    for n in files:
-        zf.write(os.path.join(OUT, n), 'Class-8I-Assembly-Posters-PDF/' + n)
-print('zip', os.path.getsize(z) >> 20, 'MB,', len(files), 'PDFs')
+# Two zips, each under 400 MB (the chat upload limit): the 22 single PDFs, and the all-in-one PDF.
+parts = {'Class-8I-Assembly-Posters-PDF-full-quality-part1-separate.zip': files[1:],
+         'Class-8I-Assembly-Posters-PDF-full-quality-part2-all-in-one.zip': files[:1]}
+for zname, members in parts.items():
+    z = os.path.join(ROOT, zname)
+    with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as zf:   # PDF streams are already compressed
+        for n in members:
+            zf.write(os.path.join(OUT, n), 'Class-8I-Assembly-Posters-PDF/' + n)
+    print(zname, os.path.getsize(z) >> 20, 'MB,', len(members), 'PDFs')

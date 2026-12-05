@@ -10,7 +10,8 @@ They are notices, not invitations: no "join us", "you're invited", RSVP or "welc
 | `final/Class-8I-Assembly-Parent-Notice-Posters.pdf` | All 22 posters, one per A4 page, ready to print or send |
 | `final/NN-name.jpg` | Each poster on its own: 2480 × 3508 px, A4 at 300 dpi |
 | `final/00-overview.jpg` | All 22 side by side |
-| `Class-8I-Assembly-Posters-PDF-full-quality.zip` | Lossless PDFs: each poster as its own A4 PDF plus all 22 in one, pixel-identical to the 300 dpi renders (418 MB; not committed, rebuilt by `python3 tools/full_quality_pdfs.py`) |
+| `Class-8I-Assembly-Posters-PDF-full-quality-part1-separate.zip` | Lossless PDFs, one A4 PDF per poster, pixel-identical to the 300 dpi renders (~210 MB) |
+| `Class-8I-Assembly-Posters-PDF-full-quality-part2-all-in-one.zip` | The same 22 posters, lossless, in one PDF (~210 MB). Both zips are rebuilt by `python3 tools/full_quality_pdfs.py`, not committed |
 
 Every poster carries the same facts:
 Class 8-I · Class Assembly · **Changing Stereotypes: Old and New** · Friday, 11 Dec 2026 (11/12/26) · 9:05 – 9:25 AM · MP Hall, HXLS ·
